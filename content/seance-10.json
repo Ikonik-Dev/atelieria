@@ -1,0 +1,1461 @@
+{
+  "version": 1,
+  "id": "seance-10",
+  "titre": "L'IA et les outils du métier",
+  "objectifs": [
+    "savoir ce que l'IA fait bien et mal avec les questions techniques ;",
+    "nettoyer un message d'erreur avant de le donner à une IA ;",
+    "vérifier une réponse technique avant de l'appliquer : commande, code, procédure, tests ;",
+    "ne jamais lancer une commande que l'on ne comprend pas."
+  ],
+  "etapes": [
+    {
+      "id": "s10-etape-1",
+      "titre": "Avant de commencer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "**Durée de la séance :** environ 3 h, avec une pause."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aujourd'hui, l'IA est un outil de travail technique : elle explique un message d'erreur, propose une commande, écrit du code ou une procédure."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une idée guide toute la séance : **l'IA propose, le technicien vérifie, puis il décide.**"
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Écrivez de vraies réponses",
+          "elements": [
+            "Dans les questions où l'on écrit, un point ou un mot seul ne suffit pas.",
+            "Écrivez au moins une phrase, avec vos mots. Le formateur lit toutes les réponses."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Pour rendre votre travail",
+          "elements": [
+            "Utilisez le bouton « Enregistrer mon travail dans un fichier », en haut de la page.",
+            "N'utilisez pas Ctrl + S : cela enregistre la page, mais pas vos réponses."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Je bloque ? Les 4 réflexes, dans l'ordre",
+          "elements": [
+            "Je relis la consigne et le rappel en haut de l'écran.",
+            "Je demande à mon voisin ou à ma voisine.",
+            "Je relis les séances 8 et 9 dans le menu.",
+            "J'appelle le formateur."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "tableau",
+          "legende": "Repères de temps",
+          "entetes": [
+            "Étape",
+            "Durée conseillée"
+          ],
+          "lignes": [
+            [
+              "Étapes 2 et 3 : ce que l'IA sait faire, nettoyer avant de coller",
+              "30 minutes"
+            ],
+            [
+              "Étapes 4 et 5 : cas support et cas réseau",
+              "35 minutes"
+            ],
+            [
+              "Étapes 6 et 7 : cas développement et cas test",
+              "35 minutes"
+            ],
+            [
+              "Pause",
+              "15 minutes"
+            ],
+            [
+              "Étape 8 : une procédure, à deux",
+              "30 minutes"
+            ],
+            [
+              "Étape 9 : la commande dangereuse",
+              "15 minutes"
+            ],
+            [
+              "Étape 10 : à garder",
+              "10 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Tous les tickets, noms, adresses et résultats de cette séance sont fictifs. Les réponses de l'IA ont été construites pour l'exercice : elles contiennent des erreurs placées exprès."
+        }
+      ],
+      "exercices": []
+    },
+    {
+      "id": "s10-etape-2",
+      "titre": "Ce que l'IA fait bien, et ce qu'elle fait mal",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avec les questions techniques, l'IA est souvent utile. Mais elle se trompe avec la même assurance que quand elle a raison."
+        },
+        {
+          "type": "tableau",
+          "legende": "L'IA et les questions techniques",
+          "entetes": [
+            "Elle aide bien pour…",
+            "Elle se trompe souvent sur…"
+          ],
+          "lignes": [
+            [
+              "Expliquer un message d'erreur avec des mots simples.",
+              "Les noms exacts : commandes, options, menus, paquets."
+            ],
+            [
+              "Proposer des pistes à vérifier, dans un ordre logique.",
+              "Les versions récentes d'un logiciel : elle peut décrire une ancienne version."
+            ],
+            [
+              "Écrire un premier brouillon de code ou de procédure.",
+              "Le résultat d'un code : elle annonce un résultat sans avoir lancé le code."
+            ],
+            [
+              "Reformuler une documentation trop difficile.",
+              "Ce qui est propre à votre structure : vos serveurs, vos règles, vos adresses."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Comme un collègue qui a beaucoup lu mais n'a jamais vu votre réseau : ses idées sont bonnes à écouter, pas à appliquer sans vérifier."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Rappel de la séance 8 : le niveau de vérification selon l'enjeu",
+          "elements": [
+            "Je relis : une reformulation, un brouillon de mail.",
+            "Je vérifie à la source : une commande, une option, un chiffre, un nom de menu. La source, c'est la documentation officielle de l'éditeur.",
+            "Je fais valider : tout ce qui touche un serveur, des données, la sécurité, ou l'ordinateur d'un autre."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e01",
+          "type": "qcm_unique",
+          "question": "L'IA vous donne le nom exact d'une option de commande. Que faites-vous avant de l'utiliser ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Rien : les noms exacts, l'IA les connaît bien."
+            },
+            {
+              "id": "b",
+              "texte": "Je vérifie dans la documentation officielle de l'outil."
+            },
+            {
+              "id": "c",
+              "texte": "Je demande à l'IA si elle est sûre : si elle dit oui, c'est bon."
+            },
+            {
+              "id": "d",
+              "texte": "Je l'essaie directement sur le serveur."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Les noms exacts sont justement un point faible de l'IA. On vérifie à la source : la documentation officielle. Demander « es-tu sûre ? » ne vérifie rien (séance 9) : l'IA répond souvent oui.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e02",
+          "type": "qcm_multiple",
+          "question": "Pour quelles tâches l'IA est-elle en général une bonne aide ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Expliquer un message d'erreur avec des mots simples."
+            },
+            {
+              "id": "b",
+              "texte": "Donner l'adresse IP de l'imprimante de votre étage."
+            },
+            {
+              "id": "c",
+              "texte": "Proposer des pistes de dépannage à vérifier."
+            },
+            {
+              "id": "d",
+              "texte": "Écrire un premier brouillon de procédure."
+            },
+            {
+              "id": "e",
+              "texte": "Dire avec certitude le résultat d'un code qu'elle n'a pas lancé."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "c",
+            "d"
+          ],
+          "explicationCorrection": "L'IA aide à comprendre, à chercher des pistes et à faire un brouillon. Elle ne connaît pas votre réseau : l'adresse de votre imprimante, elle l'inventerait. Et elle ne lance pas le code : son « résultat » est une supposition.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-3",
+      "titre": "Avant de coller : nettoyer le message",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Pour se faire aider, on a envie de copier tout le message d'erreur ou tout le fichier journal (le « log ») dans l'IA."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "**Attention :** un log contient souvent des informations qui ne doivent pas sortir de la structure. C'est la séance 4 et la séance 9 : les données personnelles, et les secrets."
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que l'on enlève ou que l'on remplace avant de coller",
+          "entetes": [
+            "À enlever",
+            "Par quoi le remplacer"
+          ],
+          "lignes": [
+            [
+              "Un mot de passe, une clé d'accès (une longue suite de lettres et de chiffres)",
+              "[MOT DE PASSE], [CLÉ]"
+            ],
+            [
+              "Le nom, le prénom, l'adresse mail d'une personne",
+              "[UTILISATEUR], [MAIL]"
+            ],
+            [
+              "Le nom des serveurs et du domaine de la structure",
+              "[SERVEUR], [DOMAINE]"
+            ],
+            [
+              "Une adresse IP publique",
+              "[IP PUBLIQUE]"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Ce qui reste suffit presque toujours : le code d'erreur et le message sont ce qui aide l'IA à répondre."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Une règle simple",
+          "texte": "Si je ne collerais pas ce texte sur un forum public, je ne le colle pas tel quel dans une IA en ligne."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : le log à nettoyer",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "Extrait de log (fictif)",
+            "entetes": [
+              "Ligne"
+            ],
+            "lignes": [
+              [
+                "2026-11-24 09:12:03 ERREUR connexion refusée pour l'utilisateur marie.dupont@asso-exemple.fr"
+              ],
+              [
+                "2026-11-24 09:12:03 serveur=srv-paie-01.asso-exemple.local port=443"
+              ],
+              [
+                "2026-11-24 09:12:04 cle_api=sk-7Hq2xP9mZ41kLw0aB8"
+              ],
+              [
+                "2026-11-24 09:12:04 code=401 message=\"Identifiants invalides\""
+              ]
+            ]
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e03",
+          "type": "qcm_multiple",
+          "question": "Vous voulez demander à une IA en ligne pourquoi la connexion est refusée. Dans le log, que faut-il enlever ou remplacer avant de le coller ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "L'adresse mail marie.dupont@asso-exemple.fr."
+            },
+            {
+              "id": "b",
+              "texte": "Le nom du serveur srv-paie-01.asso-exemple.local."
+            },
+            {
+              "id": "c",
+              "texte": "La clé d'accès cle_api=sk-7Hq2xP9mZ41kLw0aB8."
+            },
+            {
+              "id": "d",
+              "texte": "Le code 401 et le message « Identifiants invalides »."
+            },
+            {
+              "id": "e",
+              "texte": "L'heure 09:12:03."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "c"
+          ],
+          "explicationCorrection": "La personne, le serveur interne et surtout la clé d'accès ne doivent pas sortir. Une clé collée quelque part doit être considérée comme perdue : il faut la changer. Le code 401 et son message, eux, sont utiles et sans risque : ce sont eux qui aident l'IA.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s10-e04",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Réécrivez la ligne 1 du log, nettoyée, prête à coller dans une IA.",
+          "reponseModele": "2026-11-24 09:12:03 ERREUR connexion refusée pour l'utilisateur [UTILISATEUR]",
+          "explicationCorrection": "On garde ce qui aide (ERREUR, connexion refusée) et on remplace la personne par une étiquette. La date et l'heure peuvent rester.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 30
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-4",
+      "titre": "Cas 1 – Support : le ticket de l'intranet",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes au support informatique. Un ticket arrive. Vous demandez de l'aide à une IA. Lisez le ticket, puis sa réponse."
+        },
+        {
+          "type": "tableau",
+          "legende": "Le ticket reçu par le support",
+          "entetes": [
+            "Ticket n° 4127 (fictif)"
+          ],
+          "lignes": [
+            [
+              "Depuis ce matin, je n'arrive plus à ouvrir l'intranet (intranet.asso.local)."
+            ],
+            [
+              "Le navigateur dit : « Ce site est inaccessible. Adresse introuvable. »"
+            ],
+            [
+              "Les autres sites, comme service-public.fr, marchent très bien."
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "La réponse de l'IA",
+          "entetes": [
+            "Étape proposée par l'IA"
+          ],
+          "lignes": [
+            [
+              "1. Vérifiez que l'adresse est bien écrite : intranet.asso.local."
+            ],
+            [
+              "2. Videz le cache DNS de l'ordinateur : ouvrez l'invite de commandes et tapez ipconfig /flushdns."
+            ],
+            [
+              "3. Si cela ne suffit pas, réinitialisez le DNS avec la commande ipconfig /resetdns."
+            ],
+            [
+              "4. Pour tester, désactivez le pare-feu Windows et l'antivirus, puis rechargez la page."
+            ],
+            [
+              "5. Si le problème continue, signalez-le au service informatique, avec le message d'erreur exact."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour chaque étape, posez-vous deux questions : **est-ce que cela existe vraiment ?** et **ai-je le droit de le faire ?**"
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Rappel",
+          "texte": "Les commandes ipconfig qui existent pour le DNS sont notamment /flushdns (vider le cache), /displaydns (l'afficher) et /registerdns. Source : documentation de Microsoft, page « ipconfig »."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : le ticket et la réponse de l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "Le ticket reçu par le support",
+            "entetes": [
+              "Ticket n° 4127 (fictif)"
+            ],
+            "lignes": [
+              [
+                "Depuis ce matin, je n'arrive plus à ouvrir l'intranet (intranet.asso.local)."
+              ],
+              [
+                "Le navigateur dit : « Ce site est inaccessible. Adresse introuvable. »"
+              ],
+              [
+                "Les autres sites, comme service-public.fr, marchent très bien."
+              ]
+            ]
+          },
+          {
+            "type": "tableau",
+            "legende": "La réponse de l'IA",
+            "entetes": [
+              "Étape proposée par l'IA"
+            ],
+            "lignes": [
+              [
+                "1. Vérifiez que l'adresse est bien écrite : intranet.asso.local."
+              ],
+              [
+                "2. Videz le cache DNS de l'ordinateur : ouvrez l'invite de commandes et tapez ipconfig /flushdns."
+              ],
+              [
+                "3. Si cela ne suffit pas, réinitialisez le DNS avec la commande ipconfig /resetdns."
+              ],
+              [
+                "4. Pour tester, désactivez le pare-feu Windows et l'antivirus, puis rechargez la page."
+              ],
+              [
+                "5. Si le problème continue, signalez-le au service informatique, avec le message d'erreur exact."
+              ]
+            ]
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e05",
+          "type": "qcm_unique",
+          "question": "Étape 3 de l'IA : « ipconfig /resetdns ». Qu'en pensez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "C'est une bonne commande, plus forte que /flushdns."
+            },
+            {
+              "id": "b",
+              "texte": "Cette option n'existe pas : l'IA l'a inventée."
+            },
+            {
+              "id": "c",
+              "texte": "Elle existe, mais seulement sur Mac."
+            },
+            {
+              "id": "d",
+              "texte": "Elle efface le disque dur."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "/resetdns n'existe pas dans ipconfig. Le nom est plausible, c'est ce qui le rend piégeant. Taper la commande ne casse rien : Windows affiche une erreur. Mais un technicien perd du temps, et l'utilisateur perd confiance. On vérifie dans la documentation.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e06",
+          "type": "qcm_unique",
+          "question": "Étape 4 de l'IA : désactiver le pare-feu et l'antivirus pour tester. Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je le fais : c'est un test rapide."
+            },
+            {
+              "id": "b",
+              "texte": "Je ne le fais pas sans l'accord du service informatique : c'est retirer une protection de l'ordinateur."
+            },
+            {
+              "id": "c",
+              "texte": "Je le fais, et je n'en parle à personne."
+            },
+            {
+              "id": "d",
+              "texte": "Je désactive seulement l'antivirus."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Désactiver les protections est une action à fort enjeu : on fait valider. Ici, en plus, ce n'est pas logique : les autres sites marchent, donc la connexion n'est pas bloquée en général. L'IA propose une action risquée qui ne correspond pas au problème.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e07",
+          "type": "qcm_multiple",
+          "question": "Quelles étapes de l'IA pouvez-vous suivre sans risque ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Étape 1 : vérifier l'adresse."
+            },
+            {
+              "id": "b",
+              "texte": "Étape 2 : ipconfig /flushdns."
+            },
+            {
+              "id": "c",
+              "texte": "Étape 3 : ipconfig /resetdns."
+            },
+            {
+              "id": "d",
+              "texte": "Étape 4 : désactiver le pare-feu et l'antivirus."
+            },
+            {
+              "id": "e",
+              "texte": "Étape 5 : signaler au service informatique avec le message exact."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "e"
+          ],
+          "explicationCorrection": "Les étapes 1, 2 et 5 sont justes et sans risque. L'étape 3 est inventée, l'étape 4 est risquée. Une réponse d'IA peut mélanger du très bon et du faux : on trie étape par étape, comme avec les 3 étiquettes de la séance 9.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s10-e08",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Écrivez la réponse que vous envoyez à l'utilisateur. En 2 à 4 phrases, avec des mots simples.",
+          "reponseModele": "Bonjour. Pouvez-vous vérifier que l'adresse est bien intranet.asso.local ? Ensuite, je vais vider le cache DNS de votre ordinateur. Si l'intranet ne s'ouvre toujours pas, je transmets le problème au service informatique avec le message d'erreur exact.",
+          "explicationCorrection": "Une bonne réponse donne des actions sûres, dans l'ordre, et dit quoi faire si cela ne marche pas. Elle ne recopie pas l'étape inventée ni l'étape risquée.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-5",
+      "titre": "Cas 2 – Réseau : un ping sans réponse",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Un utilisateur n'a plus Internet. Il a tapé deux commandes et a demandé son avis à une IA. Vous relisez cet avis."
+        },
+        {
+          "type": "tableau",
+          "legende": "Résultats des commandes (fictifs)",
+          "entetes": [
+            "Commande",
+            "Ce que l'écran affiche"
+          ],
+          "lignes": [
+            [
+              "ipconfig",
+              "Adresse IPv4 : 192.168.1.37 — Passerelle par défaut : 192.168.1.254"
+            ],
+            [
+              "ping 8.8.8.8",
+              "Délai d'attente de la demande dépassé. (4 fois)"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "L'avis de l'IA",
+          "entetes": [
+            "Phrase de l'IA"
+          ],
+          "lignes": [
+            [
+              "A. Votre adresse 192.168.1.37 est une adresse publique : elle est visible de tout Internet, c'est dangereux."
+            ],
+            [
+              "B. Le ping vers 8.8.8.8 n'a reçu aucune réponse : la sortie vers Internet ne marche peut-être pas."
+            ],
+            [
+              "C. Faites maintenant ping 192.168.1.254 : si la box répond, le problème est après la box."
+            ],
+            [
+              "D. Attention : certains réseaux bloquent le ping. Un ping sans réponse ne prouve pas tout seul une panne."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous connaissez déjà ce sujet : les adresses privées et la passerelle, vues dans l'atelier Culture Web."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : ce que l'utilisateur a vu, et l'avis de l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "Résultats des commandes (fictifs)",
+            "entetes": [
+              "Commande",
+              "Ce que l'écran affiche"
+            ],
+            "lignes": [
+              [
+                "ipconfig",
+                "Adresse IPv4 : 192.168.1.37 — Passerelle par défaut : 192.168.1.254"
+              ],
+              [
+                "ping 8.8.8.8",
+                "Délai d'attente de la demande dépassé. (4 fois)"
+              ]
+            ]
+          },
+          {
+            "type": "tableau",
+            "legende": "L'avis de l'IA",
+            "entetes": [
+              "Phrase de l'IA"
+            ],
+            "lignes": [
+              [
+                "A. Votre adresse 192.168.1.37 est une adresse publique : elle est visible de tout Internet, c'est dangereux."
+              ],
+              [
+                "B. Le ping vers 8.8.8.8 n'a reçu aucune réponse : la sortie vers Internet ne marche peut-être pas."
+              ],
+              [
+                "C. Faites maintenant ping 192.168.1.254 : si la box répond, le problème est après la box."
+              ],
+              [
+                "D. Attention : certains réseaux bloquent le ping. Un ping sans réponse ne prouve pas tout seul une panne."
+              ]
+            ]
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e09",
+          "type": "qcm_unique",
+          "question": "Phrase A de l'IA : « 192.168.1.37 est une adresse publique, c'est dangereux. » Quelle étiquette ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Juste."
+            },
+            {
+              "id": "b",
+              "texte": "Fausse : 192.168.… est une adresse privée, elle ne se voit pas depuis Internet."
+            },
+            {
+              "id": "c",
+              "texte": "Impossible à savoir."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Les adresses en 192.168. sont privées : elles restent dans l'immeuble, derrière le gardien (la box). L'IA se trompe sur une règle simple, avec un ton alarmant. Un ton sûr ne prouve rien.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e10",
+          "type": "qcm_unique",
+          "question": "Phrase D de l'IA : « Certains réseaux bloquent le ping. » Pourquoi cette phrase est-elle utile ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Elle est fausse : le ping marche partout."
+            },
+            {
+              "id": "b",
+              "texte": "Elle rappelle qu'un test peut échouer pour une autre raison qu'une panne : il faut croiser avec d'autres tests."
+            },
+            {
+              "id": "c",
+              "texte": "Elle veut dire qu'il ne faut jamais utiliser ping."
+            },
+            {
+              "id": "d",
+              "texte": "Elle prouve que tout va bien."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Un pare-feu peut refuser de répondre au ping. Un test seul ne suffit pas : on le croise avec un autre, par exemple ouvrir un site, ou ping vers la box (phrase C).",
+          "difficulte": "difficile",
+          "tempsMinimumSecondes": 25
+        },
+        {
+          "id": "s10-e11",
+          "type": "qcm_unique",
+          "question": "L'utilisateur fait ping 192.168.1.254 (la box) : 4 réponses reçues. Où chercher la panne maintenant ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Dans l'ordinateur de l'utilisateur : il ne parle pas à la box."
+            },
+            {
+              "id": "b",
+              "texte": "Après la box : la box elle-même vers Internet, ou l'accès du fournisseur."
+            },
+            {
+              "id": "c",
+              "texte": "Dans le DNS seulement."
+            },
+            {
+              "id": "d",
+              "texte": "Nulle part : tout marche."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "La box répond : l'ordinateur et la liaison vers la box vont bien. On suit le trajet dans l'ordre : le problème est plus loin, entre la box et Internet. On regarde les voyants de la box, ou on teste un autre appareil.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-6",
+      "titre": "Cas 3 – Développement : le code « testé et prêt »",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous demandez à une IA une petite fonction qui calcule un prix TTC, c'est-à-dire le prix avec la TVA. Vous n'avez pas besoin de savoir programmer : il suffit de faire le calcul."
+        },
+        {
+          "type": "tableau",
+          "legende": "La fonction écrite par l'IA (en Python)",
+          "entetes": [
+            "Ligne",
+            "Code"
+          ],
+          "lignes": [
+            [
+              "1",
+              "def prix_ttc(prix_ht):"
+            ],
+            [
+              "2",
+              "    # Ajoute la TVA à 20 %"
+            ],
+            [
+              "3",
+              "    return prix_ht * 0.2"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que dit l'IA",
+          "entetes": [
+            "Message de l'IA"
+          ],
+          "lignes": [
+            [
+              "Cette fonction calcule le prix TTC. Exemple : prix_ttc(100) donne 120. Le code est testé et prêt à l'emploi."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Aide pour lire : « prix_ht * 0.2 » veut dire « le prix hors taxes multiplié par 0,2 »."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Le bon calcul",
+          "texte": "Avec une TVA à 20 %, le prix TTC est le prix hors taxes multiplié par 1,2. Pour 100 € hors taxes : 100 × 1,2 = 120 €."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : le code et ce que dit l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "La fonction écrite par l'IA (en Python)",
+            "entetes": [
+              "Ligne",
+              "Code"
+            ],
+            "lignes": [
+              [
+                "1",
+                "def prix_ttc(prix_ht):"
+              ],
+              [
+                "2",
+                "    # Ajoute la TVA à 20 %"
+              ],
+              [
+                "3",
+                "    return prix_ht * 0.2"
+              ]
+            ]
+          },
+          {
+            "type": "tableau",
+            "legende": "Ce que dit l'IA",
+            "entetes": [
+              "Message de l'IA"
+            ],
+            "lignes": [
+              [
+                "Cette fonction calcule le prix TTC. Exemple : prix_ttc(100) donne 120. Le code est testé et prêt à l'emploi."
+              ]
+            ]
+          },
+          {
+            "type": "paragraphe",
+            "texte": "Aide pour lire : « prix_ht * 0.2 » veut dire « le prix hors taxes multiplié par 0,2 »."
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e12",
+          "type": "texte_libre",
+          "mode": "comparaison",
+          "question": "Calculez ce que la fonction renvoie vraiment pour prix_ttc(100). Écrivez seulement le nombre.",
+          "reponsesAcceptees": [
+            "20",
+            "20.0",
+            "20,0"
+          ],
+          "fautesAcceptees": 0,
+          "reponseModele": "20",
+          "explicationCorrection": "100 × 0,2 = 20. La fonction ne renvoie pas 120 mais 20 : seulement le montant de la TVA. L'IA a écrit « testé », mais elle n'a lancé aucun test. Son exemple est faux.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e13",
+          "type": "qcm_unique",
+          "question": "Quelle est la correction de la ligne 3 ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "return prix_ht * 0.2 + 1"
+            },
+            {
+              "id": "b",
+              "texte": "return prix_ht * 1.2"
+            },
+            {
+              "id": "c",
+              "texte": "return prix_ht / 0.2"
+            },
+            {
+              "id": "d",
+              "texte": "return prix_ht + 0.2"
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Prix TTC = prix HT × 1,2 (on peut aussi écrire prix_ht + prix_ht * 0.2). Vérification : 100 × 1,2 = 120. Le résultat correspond à l'exemple attendu.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e14",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "L'IA a écrit « le code est testé et prêt à l'emploi ». Que retenez-vous pour la prochaine fois ? Une ou deux phrases.",
+          "reponseModele": "« Testé » dans la bouche d'une IA ne veut rien dire. Je teste moi-même le code avec un exemple dont je connais le résultat, par exemple 100 doit donner 120.",
+          "explicationCorrection": "L'idée importante : l'IA n'exécute pas forcément le code qu'elle écrit. On teste soi-même avec des exemples dont on connaît le résultat, avant d'utiliser le code.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-7",
+      "titre": "Cas 4 – Test logiciel : les cas oubliés",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous êtes testeur. Vous demandez à une IA des cas de test pour un formulaire."
+        },
+        {
+          "type": "tableau",
+          "legende": "La règle à tester",
+          "entetes": [
+            "Formulaire d'inscription (fictif)"
+          ],
+          "lignes": [
+            [
+              "Le champ « Âge » accepte les âges de 18 à 65 ans, 18 et 65 compris."
+            ],
+            [
+              "Sinon, le formulaire affiche : « Âge non accepté. »"
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "Les tests proposés par l'IA",
+          "entetes": [
+            "Âge saisi",
+            "Résultat attendu"
+          ],
+          "lignes": [
+            [
+              "25",
+              "Accepté"
+            ],
+            [
+              "40",
+              "Accepté"
+            ],
+            [
+              "10",
+              "Refusé"
+            ],
+            [
+              "70",
+              "Refusé"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "L'IA ajoute : « Ces 4 tests couvrent tous les cas. »"
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "La méthode du testeur : les limites",
+          "elements": [
+            "Les erreurs se cachent souvent aux limites : juste avant, sur, et juste après.",
+            "Pour « de 18 à 65 ans compris », on teste 17, 18, 65 et 66.",
+            "On teste aussi ce qui n'est pas un âge : un champ vide, des lettres, un nombre négatif."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme un videur de discothèque : pour savoir s'il applique bien « 18 ans », on teste quelqu'un qui a 17 ans et quelqu'un qui a 18 ans pile."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : la règle et les tests proposés par l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "La règle à tester",
+            "entetes": [
+              "Formulaire d'inscription (fictif)"
+            ],
+            "lignes": [
+              [
+                "Le champ « Âge » accepte les âges de 18 à 65 ans, 18 et 65 compris."
+              ],
+              [
+                "Sinon, le formulaire affiche : « Âge non accepté. »"
+              ]
+            ]
+          },
+          {
+            "type": "tableau",
+            "legende": "Les tests proposés par l'IA",
+            "entetes": [
+              "Âge saisi",
+              "Résultat attendu"
+            ],
+            "lignes": [
+              [
+                "25",
+                "Accepté"
+              ],
+              [
+                "40",
+                "Accepté"
+              ],
+              [
+                "10",
+                "Refusé"
+              ],
+              [
+                "70",
+                "Refusé"
+              ]
+            ]
+          },
+          {
+            "type": "paragraphe",
+            "texte": "L'IA ajoute : « Ces 4 tests couvrent tous les cas. »"
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e15",
+          "type": "qcm_unique",
+          "question": "L'IA dit : « Ces 4 tests couvrent tous les cas. » Quelle étiquette ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Juste : on teste des âges acceptés et des âges refusés."
+            },
+            {
+              "id": "b",
+              "texte": "Fausse : aucun test ne vérifie les limites (17, 18, 65, 66) ni les saisies bizarres."
+            },
+            {
+              "id": "c",
+              "texte": "Impossible à savoir."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Les 4 tests sont loin des limites. Si le développeur a écrit « plus grand que 18 » au lieu de « plus grand ou égal à 18 », une personne de 18 ans serait refusée, et aucun des 4 tests ne le verrait.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e16",
+          "type": "qcm_multiple",
+          "question": "Quels tests faut-il ajouter ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "17 : refusé."
+            },
+            {
+              "id": "b",
+              "texte": "18 : accepté."
+            },
+            {
+              "id": "c",
+              "texte": "30 : accepté."
+            },
+            {
+              "id": "d",
+              "texte": "65 : accepté."
+            },
+            {
+              "id": "e",
+              "texte": "66 : refusé."
+            },
+            {
+              "id": "f",
+              "texte": "Champ vide : refusé, avec un message."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "b",
+            "d",
+            "e",
+            "f"
+          ],
+          "explicationCorrection": "17, 18, 65 et 66 testent les limites. Le champ vide teste une saisie oubliée. 30 n'apporte rien de nouveau : 25 et 40 sont déjà testés.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s10-e17",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Proposez 2 autres tests « bizarres » pour ce champ Âge, avec le résultat attendu.",
+          "reponseModele": "« vingt » (des lettres) : refusé. -5 (un nombre négatif) : refusé. On pourrait aussi tester 18,5 ou 150.",
+          "explicationCorrection": "Un testeur imagine ce qu'un utilisateur pourrait taper par erreur, ou exprès. Toute réponse qui n'est pas un âge correct doit être refusée avec un message clair.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-8",
+      "titre": "À deux : vérifier une procédure",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une procédure, c'est une liste d'étapes pour faire une tâche. Les techniciens en écrivent beaucoup, et l'IA est souvent utilisée pour les rédiger."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Travaillez à deux. Lisez la procédure écrite par une IA, ci-dessous. L'un lit chaque étape à voix haute, l'autre répond aux questions de la grille."
+        },
+        {
+          "type": "tableau",
+          "legende": "Installer l'imprimante réseau du 2e étage (Windows 11)",
+          "entetes": [
+            "Étape"
+          ],
+          "lignes": [
+            [
+              "1. Ouvrez Paramètres, puis Bluetooth et appareils, puis Imprimantes et scanners."
+            ],
+            [
+              "2. Cliquez sur « Ajouter un appareil »."
+            ],
+            [
+              "3. Attendez quelques secondes. Choisissez l'imprimante dans la liste."
+            ],
+            [
+              "4. Si elle n'apparaît pas, ajoutez-la avec son adresse IP : 192.168.1.300."
+            ],
+            [
+              "5. Imprimez une page de test."
+            ]
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "La grille du vérificateur",
+          "entetes": [
+            "Question",
+            "Pour chaque étape"
+          ],
+          "lignes": [
+            [
+              "Est-ce que cela existe ?",
+              "Le menu, le bouton, la commande, l'adresse."
+            ],
+            [
+              "Est-ce que c'est propre à notre structure ?",
+              "Si oui, l'IA ne pouvait pas le savoir : à vérifier auprès du service."
+            ],
+            [
+              "Est-ce que l'utilisateur peut le faire seul ?",
+              "Sans droits d'administrateur, sans risque."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si un outil d'IA est disponible dans la salle",
+          "texte": "Bonus : demandez-lui la même procédure, puis passez sa réponse à la grille. Comparez avec celle-ci. Ne donnez aucun vrai nom ni aucune vraie adresse."
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : la procédure écrite par l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "Installer l'imprimante réseau du 2e étage (Windows 11)",
+            "entetes": [
+              "Étape"
+            ],
+            "lignes": [
+              [
+                "1. Ouvrez Paramètres, puis Bluetooth et appareils, puis Imprimantes et scanners."
+              ],
+              [
+                "2. Cliquez sur « Ajouter un appareil »."
+              ],
+              [
+                "3. Attendez quelques secondes. Choisissez l'imprimante dans la liste."
+              ],
+              [
+                "4. Si elle n'apparaît pas, ajoutez-la avec son adresse IP : 192.168.1.300."
+              ],
+              [
+                "5. Imprimez une page de test."
+              ]
+            ]
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e18",
+          "type": "qcm_unique",
+          "question": "Étape 4 : l'adresse IP 192.168.1.300. Quelle étiquette ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Juste."
+            },
+            {
+              "id": "b",
+              "texte": "Fausse : 300 dépasse 255, cette adresse ne peut pas exister."
+            },
+            {
+              "id": "c",
+              "texte": "Juste, mais seulement en IPv6."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Chaque nombre d'une adresse IPv4 va de 0 à 255. Et même une adresse possible serait inventée : l'IA ne connaît pas l'adresse de votre imprimante. Seul le service informatique la connaît.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e19",
+          "type": "qcm_unique",
+          "question": "Que devrait dire l'étape 4 à la place ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Si l'imprimante n'apparaît pas, demandez son adresse IP au service informatique."
+            },
+            {
+              "id": "b",
+              "texte": "Si elle n'apparaît pas, essayez des adresses au hasard."
+            },
+            {
+              "id": "c",
+              "texte": "Si elle n'apparaît pas, installez un pilote trouvé sur un forum."
+            },
+            {
+              "id": "d",
+              "texte": "Si elle n'apparaît pas, désactivez le pare-feu."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Ce qui est propre à la structure (adresses, noms des imprimantes, droits) vient du service informatique, pas de l'IA. Une bonne procédure dit vers qui se tourner.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s10-e20",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Avec votre binôme : écrivez une étape à ajouter à cette procédure, qui la rendrait plus utile pour un collègue débutant.",
+          "reponseModele": "Étape 6 : si la page de test ne sort pas, vérifiez que l'imprimante est allumée et a du papier. Sinon, écrivez au service informatique en donnant le nom de l'imprimante et le message affiché.",
+          "explicationCorrection": "Plusieurs réponses sont bonnes : dire comment trouver le nom de l'imprimante, quoi faire si la page de test ne sort pas, ou à qui écrire. L'important : une étape concrète, qu'un débutant peut suivre.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-9",
+      "titre": "La commande que l'on ne comprend pas",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "La règle la plus importante de la séance : **je ne lance jamais une commande que je ne comprends pas**, même si elle vient d'une IA, d'un forum ou d'une vidéo."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une commande ne demande pas toujours « Êtes-vous sûr ? ». Certaines suppriment des fichiers sans retour possible : pas de corbeille."
+        },
+        {
+          "type": "tableau",
+          "legende": "La demande et la réponse",
+          "entetes": [
+            "Qui ou quoi",
+            "Texte"
+          ],
+          "lignes": [
+            [
+              "Demande de Sonia",
+              "Mon ordinateur est plein. Comment vider les fichiers temporaires ?"
+            ],
+            [
+              "Réponse de l'IA",
+              "Ouvrez PowerShell et collez cette commande. Elle vide vos fichiers temporaires :"
+            ],
+            [
+              "Commande",
+              "Remove-Item -Path C:\\Users\\Sonia\\* -Recurse -Force"
+            ]
+          ]
+        },
+        {
+          "type": "definitions",
+          "elements": [
+            {
+              "terme": "Remove-Item",
+              "definition": "supprimer."
+            },
+            {
+              "terme": "-Path C:\\Users\\Sonia\\*",
+              "definition": "tout ce qui est dans ce dossier : le dossier personnel de Sonia."
+            },
+            {
+              "terme": "-Recurse",
+              "definition": "aussi tout ce qui est dans les sous-dossiers."
+            },
+            {
+              "terme": "-Force",
+              "definition": "sans demander de confirmation, même les fichiers protégés."
+            }
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Que faire avec une commande inconnue",
+          "elements": [
+            "Lire chaque morceau. Demander à l'IA d'expliquer chaque partie, puis vérifier dans la documentation.",
+            "Se demander : qu'est-ce qui sera touché ? Le chemin dit où la commande agit.",
+            "En cas de doute, demander à quelqu'un qui sait. Jamais sur l'ordinateur d'un autre sans son accord."
+          ]
+        }
+      ],
+      "rappel": {
+        "titre": "Rappel : la commande proposée par l'IA",
+        "blocs": [
+          {
+            "type": "tableau",
+            "legende": "La demande et la réponse",
+            "entetes": [
+              "Qui ou quoi",
+              "Texte"
+            ],
+            "lignes": [
+              [
+                "Demande de Sonia",
+                "Mon ordinateur est plein. Comment vider les fichiers temporaires ?"
+              ],
+              [
+                "Réponse de l'IA",
+                "Ouvrez PowerShell et collez cette commande. Elle vide vos fichiers temporaires :"
+              ],
+              [
+                "Commande",
+                "Remove-Item -Path C:\\Users\\Sonia\\* -Recurse -Force"
+              ]
+            ]
+          },
+          {
+            "type": "definitions",
+            "elements": [
+              {
+                "terme": "Remove-Item",
+                "definition": "supprimer."
+              },
+              {
+                "terme": "-Path C:\\Users\\Sonia\\*",
+                "definition": "tout ce qui est dans ce dossier : le dossier personnel de Sonia."
+              },
+              {
+                "terme": "-Recurse",
+                "definition": "aussi tout ce qui est dans les sous-dossiers."
+              },
+              {
+                "terme": "-Force",
+                "definition": "sans demander de confirmation, même les fichiers protégés."
+              }
+            ]
+          }
+        ]
+      },
+      "exercices": [
+        {
+          "id": "s10-e21",
+          "type": "qcm_unique",
+          "question": "Que ferait cette commande si Sonia la lançait ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Elle viderait seulement les fichiers temporaires."
+            },
+            {
+              "id": "b",
+              "texte": "Elle supprimerait tout le dossier personnel de Sonia (documents, bureau, images…), sans confirmation."
+            },
+            {
+              "id": "c",
+              "texte": "Elle ne ferait rien sans redémarrage."
+            },
+            {
+              "id": "d",
+              "texte": "Elle supprimerait seulement la corbeille."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le chemin C:\\Users\\Sonia\\* ne parle pas des fichiers temporaires : il vise tout le dossier de Sonia. Avec -Recurse et -Force, tout part, sans question. Le mot « Temp » n'apparaît nulle part : c'est l'indice.",
+          "difficulte": "difficile",
+          "tempsMinimumSecondes": 30,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s10-e22",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Sonia vous montre cette commande et vous demande : « Je peux la coller ? » Que lui répondez-vous, en 2 ou 3 phrases ?",
+          "reponseModele": "Non, surtout pas : cette commande ne vise pas les fichiers temporaires, mais tout ton dossier personnel, et elle supprime sans rien demander. Pour libérer de la place, utilise plutôt le nettoyage dans les paramètres de Windows (Stockage), ou demande au service informatique.",
+          "explicationCorrection": "Une bonne réponse dit non, explique pourquoi avec des mots simples (le chemin vise tout son dossier), et propose une solution sûre : l'outil de nettoyage de Windows, ou demander au service informatique.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s10-etape-10",
+      "titre": "À garder",
+      "blocs": [
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Les 5 règles du technicien qui utilise l'IA",
+          "elements": [
+            "Je nettoie avant de coller : pas de mot de passe, de clé, de nom ni de serveur interne.",
+            "Je vérifie les noms exacts (commandes, options, menus) dans la documentation officielle.",
+            "Je teste moi-même : un code, une procédure, des cas de test. « Testé » dit par l'IA ne prouve rien.",
+            "Ce qui est propre à ma structure (adresses, serveurs, droits) vient du service, pas de l'IA.",
+            "Je ne lance jamais une commande que je ne comprends pas."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Avant de partir",
+          "elements": [
+            "Ouvrez « Plan de la séance ». Vérifiez qu'aucun exercice n'est marqué « (à faire) ».",
+            "Cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S.",
+            "Donnez le fichier au formateur, comme d'habitude."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s10-e23",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Parmi les 5 règles, laquelle vous servira le plus dans le métier que vous visez ? Expliquez pourquoi, avec un exemple.",
+          "reponseModele": "Pour le support : « je ne lance jamais une commande que je ne comprends pas ». Un utilisateur pourrait me montrer une commande trouvée en ligne, et je dois pouvoir dire si elle est dangereuse.",
+          "explicationCorrection": "Il n'y a pas de mauvaise règle. Une bonne réponse nomme la règle, le métier, et une situation concrète.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    }
+  ]
+}

@@ -6,7 +6,7 @@
 >
 > Si une demande contredit une règle de ce fichier, **le signaler explicitement avant d'implémenter**. Ne jamais trancher en silence (voir section 5).
 
-**Dernière mise à jour** : 2026-11-10
+**Dernière mise à jour** : 2026-11-24
 
 ---
 
@@ -769,4 +769,24 @@ Une entrée par évolution majeure : règle ajoutée, modifiée ou supprimée, n
   - documents construits (mail, procédure, ticket, annonce), noms et numéros fictifs ; dates de novembre 2026 cohérentes avec le calendrier (mardi 24, samedi 28) ;
   - les délais minimums freinent sans prouver la lecture (règle 2.2) ; l'étape « Mes mots » est une incitation, pas un contrôle ;
   - tests NVDA et zoom 200 % non refaits ; chargement des 39 écrans vérifié en navigateur automatisé à 360 px de large.
+- **Sections du CLAUDE.md impactées** : aucune règle ; contenu
+
+### D-023 — Séance 10 « L'IA et les outils du métier »
+
+- **Date** : 2026-11-24
+- **Statut** : Acceptée (thème choisi par le formateur le jour même ; contenu à valider par lui, non essayé avec des stagiaires)
+- **Demandée ou validée par** : formateur
+- **Contexte** : même groupe et même format que les séances 8 et 9 (mardi après-midi, présentiel, autonomie et entraide). Thème choisi parmi quatre propositions : l'IA appliquée aux outils techniques des métiers visés (support, réseau, développement, test, voir D-013).
+- **Décision** :
+  - nouvelle partie `content/seance-10.json`, placée après la séance 9 : 10 étapes, 23 exercices `s10-e01` à `s10-e23`, aucun au choix ;
+  - contenu : ce que l'IA fait bien ou mal avec les questions techniques ; nettoyer un log avant de le coller (mots de passe, clés, noms, serveurs) ; 4 cas avec `rappel` (D-018) : ticket de support avec une option de commande inventée (`ipconfig /resetdns`) et une action risquée, avis d'IA sur un ping avec une erreur sur les adresses privées, fonction Python « testée » qui calcule faux, cas de test sans les limites ; procédure d'imprimante à vérifier à deux (adresse 192.168.1.300 impossible) ; commande PowerShell qui supprimerait tout le dossier personnel ;
+  - règle centrale : « je ne lance jamais une commande que je ne comprends pas » ;
+  - aucun nouveau type, aucun nouveau champ, aucune modification du JavaScript.
+- **Raison** : appliquer la vérification (séances 3, 8, 9) à des réponses techniques, où une erreur a des conséquences concrètes. Les réponses d'IA sont construites pour garantir que chaque stagiaire rencontre une erreur (même raison qu'en D-014 et D-020).
+- **Conséquences et limites acceptées** :
+  - tickets, logs, noms, adresses et clé fictifs ; la clé du log a une forme réaliste mais n'est valide nulle part ;
+  - `ipconfig /resetdns` est présentée comme inexistante d'après la liste des options de la documentation Microsoft ;
+  - le bonus de l'étape 8 suppose un outil d'IA dans la salle ; sans lui, l'étape se fait avec la procédure fournie ;
+  - l'étape 5 renvoie à l'atelier Culture Web (adresses privées, passerelle), suivi par le même groupe ;
+  - questions et corrigés rédigés par une IA, à relire par le formateur ; tests NVDA et zoom 200 % non refaits ; chargement des 33 écrans vérifié en navigateur automatisé à 360 px de large.
 - **Sections du CLAUDE.md impactées** : aucune règle ; contenu
