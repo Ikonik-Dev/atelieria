@@ -72,7 +72,8 @@ IA_prise_en_main/
 │   ├── seance-7.json           Séance 7 : Aller plus loin : l'IA sur mon ordinateur (IA locale)
 │   ├── seance-8.json           Séance 8 : Esprit critique et usages métier (4 cas métier, travail à deux)
 │   ├── seance-9.json           Séance 9 : Revenir sur les pièges (consignes, 3 étiquettes, données personnelles)
-│   └── seance-10.json          Séance 10 : L'IA et les outils du métier (support, réseau, développement, test)
+│   ├── seance-10.json          Séance 10 : L'IA et les outils du métier (support, réseau, développement, test)
+│   └── seance-11.json          Séance 11 : Utilisation autonome et responsable (D-024)
 │
 ├── formateur/
 │   ├── atelier-banc-essai/     Affiche des règles à imprimer pour le banc d'essai (séance 7)
@@ -106,7 +107,8 @@ Les fichiers d'origine placés à la racine du dossier (8 PNG, livret du stagiai
 | Séance 8 | 10 | 29 | 3 (l'IA se relit elle-même) |
 | Séance 9 | 10 | 29 | 0 |
 | Séance 10 | 10 | 23 | 0 |
-| **Total** | **93** | **212** | **44** |
+| Séance 11 | 10 | 27 | 2 |
+| **Total** | **103** | **239** | **46** |
 
 ### Répartition des illustrations
 

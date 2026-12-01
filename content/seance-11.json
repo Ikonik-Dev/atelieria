@@ -1,0 +1,1112 @@
+{
+  "version": 1,
+  "id": "seance-11",
+  "titre": "Utilisation autonome et responsable",
+  "objectifs": [
+    "décider quand utiliser l'IA, et quand ne pas l'utiliser ;",
+    "utiliser l'IA pour apprendre, pas pour faire à sa place ;",
+    "dire honnêtement qu'on a utilisé une IA ;",
+    "respecter les règles d'une entreprise et les droits des autres ;",
+    "écrire ses propres règles d'usage de l'IA."
+  ],
+  "etapes": [
+    {
+      "id": "s11-etape-1",
+      "titre": "Avant de commencer",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "**Durée de la séance :** environ 3 h 30, avec une pause."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Vous savez maintenant utiliser une IA et vérifier ses réponses. Aujourd'hui, la question change : **quand** l'utiliser, **comment** l'utiliser pour progresser, et **comment** l'utiliser correctement au travail."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Être autonome avec l'IA, ce n'est pas l'utiliser pour tout. C'est savoir choisir, et rester capable de faire sans elle."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Écrivez de vraies réponses",
+          "elements": [
+            "Dans les questions où l'on écrit, un point ou un mot seul ne suffit pas.",
+            "Écrivez au moins une phrase, avec vos mots. Aujourd'hui plus que jamais : c'est le sujet de la séance."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Pour rendre votre travail",
+          "elements": [
+            "Utilisez le bouton « Enregistrer mon travail dans un fichier », en haut de la page.",
+            "N'utilisez pas Ctrl + S : cela enregistre la page, mais pas vos réponses.",
+            "Si vous avez un fichier des séances précédentes, importez-le **avant** de commencer. Après, il remplacerait votre travail du jour."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Je bloque ? Les 4 réflexes, dans l'ordre",
+          "elements": [
+            "Je relis la consigne.",
+            "Je demande à mon voisin ou à ma voisine.",
+            "Je relis les séances 4 et 9 dans le menu.",
+            "J'appelle le formateur."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "tableau",
+          "legende": "Repères de temps",
+          "entetes": [
+            "Étape",
+            "Durée conseillée"
+          ],
+          "lignes": [
+            [
+              "Étape 2 : IA ou pas IA ?",
+              "30 minutes"
+            ],
+            [
+              "Étape 3 : apprendre avec l'IA, sans qu'elle fasse à ma place",
+              "35 minutes"
+            ],
+            [
+              "Étape 4 : dire que j'ai utilisé une IA",
+              "20 minutes"
+            ],
+            [
+              "Pause",
+              "15 minutes"
+            ],
+            [
+              "Étape 5 : les règles de l'entreprise",
+              "25 minutes"
+            ],
+            [
+              "Étape 6 : les droits des autres",
+              "20 minutes"
+            ],
+            [
+              "Étape 7 : utiliser l'IA avec mesure",
+              "15 minutes"
+            ],
+            [
+              "Étape 8 : mes règles, puis à deux",
+              "30 minutes"
+            ],
+            [
+              "Étape 10 : à garder",
+              "10 minutes"
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Les personnes, les entreprises et les situations de cette séance sont fictives."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e01",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Pour commencer : citez une chose que vous faites aujourd'hui avec une IA, et une chose que vous ne voudriez jamais lui confier. Expliquez en une phrase pourquoi.",
+          "reponseModele": "Je l'utilise pour corriger l'orthographe de mes mails. Je ne lui confierais jamais une lettre de motivation entière, parce que le recruteur doit entendre ma voix.",
+          "explicationCorrection": "Pas de mauvaise réponse. Vous relirez cette réponse à la fin de la séance, à l'étape 8.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-2",
+      "titre": "IA ou pas IA ? Les 4 questions",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Avant d'ouvrir une IA, posez-vous 4 questions. Si une réponse vous fait hésiter, on ralentit."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Les 4 questions avant d'utiliser une IA",
+          "elements": [
+            "**Dois-je apprendre à le faire moi-même ?** En formation, un exercice sert à apprendre. Si l'IA le fait, je n'apprends rien.",
+            "**Saurai-je vérifier le résultat ?** Si je ne peux pas dire si c'est juste, je ne peux pas l'utiliser.",
+            "**Y a-t-il des données à protéger ?** Noms, santé, mots de passe, documents de l'entreprise (séances 4 et 9).",
+            "**Ai-je le droit ?** Les règles de l'entreprise, de la formation, de l'examen."
+          ],
+          "numerotee": true
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme la voiture et la marche. La voiture va plus vite. Mais pour aller chercher le pain au coin de la rue, on marche. Et si on ne marche plus jamais, on perd ses jambes."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Pour chaque situation suivante, choisissez : j'utilise l'IA, j'utilise l'IA avec prudence, ou je ne l'utilise pas."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e02",
+          "type": "qcm_unique",
+          "question": "Situation : vous devez vérifier l'orthographe d'un mail que vous avez écrit vous-même, sans donnée personnelle.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Le texte est le vôtre, vous pouvez relire la correction, et il n'y a rien à protéger. Les 4 questions sont au vert. Pensez quand même à relire : l'IA change parfois le sens d'une phrase.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e03",
+          "type": "qcm_unique",
+          "question": "Situation : en formation, l'exercice demande d'écrire vous-même une procédure, pour vous entraîner.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "c",
+          "explicationCorrection": "La question 1 est rouge : l'exercice sert à apprendre. Si l'IA l'écrit, vous ne saurez pas le faire le jour où il le faudra. Vous pouvez demander à l'IA de vous expliquer une notion, mais l'écriture, c'est à vous.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e04",
+          "type": "qcm_unique",
+          "question": "Situation : au travail, une collègue vous demande de résumer un compte rendu de réunion qui contient les noms des participants et leurs arrêts maladie.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "c",
+          "explicationCorrection": "Des données de santé de personnes réelles : on ne les met pas dans une IA en ligne. Et au travail, il faut d'abord savoir si c'est autorisé. On résume soi-même, ou on retire les données et on demande avant.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e05",
+          "type": "qcm_unique",
+          "question": "Situation : vous ne comprenez pas un mot technique dans une documentation, par exemple « passerelle ».",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "a",
+          "explicationCorrection": "Faire expliquer une notion, c'est un bon usage pour apprendre. Comme d'habitude, on vérifie avec une source si c'est important (séance 3).",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e06",
+          "type": "qcm_unique",
+          "question": "Situation : au travail, vous voulez demander à une IA de corriger un script qui contient un mot de passe de serveur.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "On peut se faire aider, mais pas avec le secret dedans : on remplace le mot de passe par [MOT DE PASSE] (séance 10). Et au travail, on vérifie que l'outil est autorisé. D'où « avec prudence ».",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e07",
+          "type": "qcm_unique",
+          "question": "Situation : vous passez un test de positionnement pour une entreprise. La consigne dit : « sans aide extérieure ».",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise l'IA."
+            },
+            {
+              "id": "b",
+              "texte": "J'utilise l'IA, avec prudence : je vérifie ou je demande avant."
+            },
+            {
+              "id": "c",
+              "texte": "Je n'utilise pas l'IA pour ça."
+            }
+          ],
+          "reponseCorrecte": "c",
+          "explicationCorrection": "La question 4 est rouge : ce n'est pas permis. Et le test sert justement à savoir ce que vous savez faire, vous. Tricher, c'est risquer d'être recruté pour un poste où l'on sera en difficulté.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-3",
+      "titre": "Apprendre avec l'IA, sans qu'elle fasse à ma place",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "L'IA peut faire deux choses très différentes : **faire à votre place**, ou **vous aider à apprendre**. Ce n'est pas l'outil qui change : c'est la façon de lui demander."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme à la salle de sport. Si un coach soulève les poids à votre place, l'exercice est fait, mais vous n'avez pas pris de muscle."
+        },
+        {
+          "type": "tableau",
+          "legende": "Deux façons de demander",
+          "entetes": [
+            "L'IA fait à ma place",
+            "L'IA m'aide à apprendre"
+          ],
+          "lignes": [
+            [
+              "« Écris la réponse à cette question. »",
+              "« Ne me donne pas la réponse. Pose-moi des questions pour m'aider à la trouver. »"
+            ],
+            [
+              "« Corrige mon texte. »",
+              "« Montre-moi mes erreurs et explique-les. Je corrige moi-même. »"
+            ],
+            [
+              "« Fais-moi une fiche de résolution. »",
+              "« Voici ma fiche. Qu'est-ce qui manque ? »"
+            ],
+            [
+              "« Explique-moi le DNS. » (puis on recopie)",
+              "« Explique-moi le DNS, puis pose-moi 3 questions pour vérifier que j'ai compris. »"
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Le test de la voix haute",
+          "texte": "Après avoir utilisé une IA, demandez-vous : pourrais-je expliquer cette réponse à voix haute, sans la relire ? Si non, je n'ai pas appris : j'ai seulement recopié (séance 9)."
+        },
+        {
+          "type": "encadre",
+          "style": "astuce",
+          "titre": "Si un outil d'IA est disponible dans la salle",
+          "texte": "Essayez une demande « qui aide à apprendre » du tableau sur une notion de l'atelier Culture Web ou de cet atelier. Observez : l'IA respecte-t-elle la consigne de ne pas donner la réponse ?"
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e08",
+          "type": "qcm_unique",
+          "question": "Laquelle de ces demandes aide le plus à apprendre ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Réponds à l'exercice 5 à ma place. »"
+            },
+            {
+              "id": "b",
+              "texte": "« Écris-moi une réponse qui a l'air d'avoir été écrite par un stagiaire. »"
+            },
+            {
+              "id": "c",
+              "texte": "« Je ne comprends pas l'exercice 5. Explique-moi la notion, sans me donner la réponse. »"
+            },
+            {
+              "id": "d",
+              "texte": "« Donne-moi toutes les réponses de la séance. »"
+            }
+          ],
+          "reponseCorrecte": "c",
+          "explicationCorrection": "On garde l'effort de trouver, et l'IA explique ce qui manque. Demander une réponse « qui a l'air d'un stagiaire », c'est vouloir cacher l'usage de l'IA : c'est exactement ce qu'il ne faut pas faire.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s11-e09",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Réécrivez cette demande pour qu'elle vous aide à apprendre : « Écris ma fiche de résolution pour l'erreur DNS_PROBE_FINISHED_NXDOMAIN. »",
+          "reponseModele": "Voici ma fiche de résolution pour l'erreur DNS_PROBE_FINISHED_NXDOMAIN. Ne la réécris pas. Dis-moi seulement quelles rubriques manquent ou sont floues, et pose-moi des questions pour que je les complète.",
+          "explicationCorrection": "Une bonne demande garde le travail chez vous : vous écrivez, l'IA relit, questionne ou explique. Par exemple : vous donnez votre brouillon et demandez ce qui manque.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        },
+        {
+          "id": "s11-e10",
+          "type": "qcm_unique",
+          "question": "Une stagiaire répond aux exercices de la formation en copiant les réponses d'une IA. Elle finit vite, avec de bonnes notes. Qu'est-ce qu'elle risque le plus ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Rien : le travail est fait."
+            },
+            {
+              "id": "b",
+              "texte": "De ne pas savoir faire seule, en stage ou en entretien, ce que la formation devait lui apprendre."
+            },
+            {
+              "id": "c",
+              "texte": "Que l'IA lui fasse payer les réponses."
+            },
+            {
+              "id": "d",
+              "texte": "Que son ordinateur tombe en panne."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "La note n'est pas le but : le but, c'est la compétence. En entretien ou en stage, il n'y a pas de bouton « copier ». Et le formateur ne peut plus l'aider, car il ne voit pas ce qu'elle ne sait pas faire.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e11",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Choisissez une notion des ateliers que vous ne maîtrisez pas encore bien. Écrivez la demande que vous feriez à une IA pour l'apprendre vraiment, pas pour recopier.",
+          "reponseModele": "Je confonds encore le code 304 et le mot « cache » dans l'onglet Réseau. Explique-moi la différence avec un exemple simple, puis pose-moi 2 questions pour vérifier que j'ai compris. Ne donne les réponses qu'après mes réponses.",
+          "explicationCorrection": "Une bonne demande dit ce que vous savez déjà, ce qui bloque, et demande une explication puis des questions ou un exercice pour vérifier.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-4",
+      "titre": "Dire que j'ai utilisé une IA",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Utiliser une IA n'est pas une faute. Le cacher peut en devenir une : le lecteur croit que tout vient de vous."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Dire qu'on a utilisé une IA, c'est comme dire « j'ai fait relire ma lettre par un ami ». C'est honnête, et ça montre qu'on sait s'organiser."
+        },
+        {
+          "type": "tableau",
+          "legende": "Comment le dire simplement",
+          "entetes": [
+            "Situation",
+            "Phrase possible"
+          ],
+          "lignes": [
+            [
+              "Un mail au travail, préparé avec une IA",
+              "En général, rien à signaler si vous l'avez relu et que vous en êtes responsable. Si on vous le demande, vous le dites."
+            ],
+            [
+              "Un document de travail, un rapport",
+              "« Première version rédigée avec l'aide d'une IA, relue et complétée par moi. »"
+            ],
+            [
+              "Un exercice de formation",
+              "« J'ai utilisé une IA pour comprendre la notion. La réponse est écrite avec mes mots. »"
+            ],
+            [
+              "Un test ou un examen",
+              "Si l'IA n'est pas autorisée, on ne l'utilise pas. Point."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Ce qui ne change jamais",
+          "texte": "Même aidé par une IA, c'est vous qui signez. Vous êtes responsable de ce que vous envoyez (séances 8 et 9)."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e12",
+          "type": "qcm_unique",
+          "question": "Vous avez préparé votre lettre de motivation avec une IA, puis vous l'avez beaucoup modifiée. En entretien, le recruteur demande : « C'est vous qui l'avez écrite ? » Que répondez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "« Oui, entièrement seul. »"
+            },
+            {
+              "id": "b",
+              "texte": "« Je me suis aidé d'une IA pour une première version, puis je l'ai réécrite avec mes mots et mes exemples. »"
+            },
+            {
+              "id": "c",
+              "texte": "« Non, c'est l'IA. »"
+            },
+            {
+              "id": "d",
+              "texte": "Je change de sujet."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Honnête et valorisant : vous montrez que vous savez utiliser l'outil ET garder la main. Mentir est risqué : le recruteur peut poser une question sur un passage que vous ne sauriez pas expliquer.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e13",
+          "type": "qcm_unique",
+          "question": "Pourquoi cacher l'usage d'une IA peut-il poser problème au travail ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Parce que l'IA est toujours interdite."
+            },
+            {
+              "id": "b",
+              "texte": "Parce que le lecteur ne sait pas qu'il doit peut-être vérifier, et que l'entreprise a parfois des règles sur les outils autorisés."
+            },
+            {
+              "id": "c",
+              "texte": "Parce que l'IA envoie une copie au patron."
+            },
+            {
+              "id": "d",
+              "texte": "Cela ne pose jamais de problème."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le lecteur fait plus confiance à un texte qu'il croit écrit et vérifié par un humain. Et beaucoup d'entreprises encadrent l'usage de l'IA : la transparence protège tout le monde.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s11-e14",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Vous rendez un compte rendu à votre tuteur de stage. Vous avez utilisé une IA pour la mise en forme et l'orthographe. Écrivez la phrase que vous ajoutez à la fin.",
+          "reponseModele": "J'ai utilisé une IA pour la mise en forme et la correction de l'orthographe. Le contenu et les observations sont les miens, et j'ai tout relu.",
+          "explicationCorrection": "Une bonne phrase est courte, dit ce que l'IA a fait, et ce que vous avez fait vous-même.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-5",
+      "titre": "Les règles de l'entreprise",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Au travail, vous n'êtes pas seul à décider. L'entreprise a souvent des règles sur les outils informatiques : c'est la **charte informatique**. De plus en plus, elle parle aussi de l'IA."
+        },
+        {
+          "type": "definitions",
+          "elements": [
+            {
+              "terme": "Charte informatique",
+              "definition": "le règlement d'une entreprise sur l'usage des ordinateurs, d'Internet et des logiciels. On la signe souvent en arrivant."
+            },
+            {
+              "terme": "Outil autorisé",
+              "definition": "un outil choisi ou accepté par l'entreprise, souvent avec un contrat qui protège ses données."
+            },
+            {
+              "terme": "Compte personnel",
+              "definition": "votre propre compte sur un outil d'IA, en dehors de tout contrat avec l'entreprise."
+            }
+          ]
+        },
+        {
+          "type": "tableau",
+          "legende": "Ce que l'on vérifie en arrivant dans une entreprise",
+          "entetes": [
+            "Question à poser",
+            "À qui"
+          ],
+          "lignes": [
+            [
+              "A-t-on le droit d'utiliser une IA ? Laquelle ?",
+              "Au tuteur, au responsable, au service informatique."
+            ],
+            [
+              "Quelles données peut-on y mettre ?",
+              "Au tuteur ou au service informatique."
+            ],
+            [
+              "Faut-il dire quand un document est fait avec une IA ?",
+              "Au tuteur."
+            ]
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme les clés d'un local. Même si vous savez ouvrir la porte, vous demandez d'abord si vous avez le droit d'entrer."
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Le piège du compte personnel",
+          "texte": "Coller un document de l'entreprise dans votre compte personnel d'IA, c'est faire sortir ce document de l'entreprise. Même avec une bonne intention, c'est souvent interdit."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e15",
+          "type": "qcm_unique",
+          "question": "Premier jour de stage. Vous voulez utiliser une IA pour vous aider à répondre aux tickets. Que faites-vous d'abord ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "J'utilise mon compte personnel : c'est plus rapide."
+            },
+            {
+              "id": "b",
+              "texte": "Je demande à mon tuteur si c'est autorisé, avec quel outil et quelles données."
+            },
+            {
+              "id": "c",
+              "texte": "Je l'utilise en cachette, pour voir."
+            },
+            {
+              "id": "d",
+              "texte": "Je demande à l'IA si c'est autorisé."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Les règles sont propres à chaque entreprise : seul quelqu'un de l'entreprise peut vous répondre. L'IA ne connaît pas la charte de votre entreprise.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e16",
+          "type": "qcm_multiple",
+          "question": "Votre entreprise autorise un outil d'IA, mais « sans données clients ». Que pouvez-vous lui demander ? Cochez toutes les bonnes réponses.",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Expliquer un message d'erreur Windows, sans nom ni adresse."
+            },
+            {
+              "id": "b",
+              "texte": "Résumer le mail d'un client, avec son nom et son numéro de contrat."
+            },
+            {
+              "id": "c",
+              "texte": "Proposer un plan pour une procédure interne générale."
+            },
+            {
+              "id": "d",
+              "texte": "Analyser la liste des clients en retard de paiement."
+            },
+            {
+              "id": "e",
+              "texte": "Reformuler une phrase que vous avez écrite, sans donnée client."
+            }
+          ],
+          "reponsesCorrectes": [
+            "a",
+            "c",
+            "e"
+          ],
+          "explicationCorrection": "Tout ce qui contient des données de clients (nom, contrat, retards de paiement) est exclu par la règle. Les questions générales et vos propres textes sans données sont permis.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 30
+        },
+        {
+          "id": "s11-e17",
+          "type": "qcm_unique",
+          "question": "Un collègue vous dit : « Tout le monde colle les mails clients dans son IA perso, personne ne vérifie. » Que faites-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je fais comme tout le monde."
+            },
+            {
+              "id": "b",
+              "texte": "Je ne le fais pas, et si j'ai un doute, je pose la question au tuteur ou au service informatique."
+            },
+            {
+              "id": "c",
+              "texte": "Je dénonce mon collègue immédiatement."
+            },
+            {
+              "id": "d",
+              "texte": "Je supprime son compte."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "« Tout le monde le fait » ne rend pas une pratique autorisée. Vous êtes responsable de vos propres actes. Poser la question calmement est la bonne réponse : le reste n'est pas votre rôle.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-6",
+      "titre": "Les droits des autres",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Une IA peut fabriquer des textes, des images, des voix. Ce n'est pas parce qu'on **peut** le faire qu'on en a le **droit**."
+        },
+        {
+          "type": "tableau",
+          "legende": "Trois règles simples",
+          "entetes": [
+            "Règle",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Pas d'image ni de voix d'une personne réelle sans son accord.",
+              "Faire dire à un collègue, avec sa voix imitée, des choses qu'il n'a pas dites."
+            ],
+            [
+              "Pas de faux présenté comme vrai.",
+              "Une fausse capture d'écran, un faux avis client, une fausse photo d'un événement."
+            ],
+            [
+              "Ne pas faire passer le travail d'un autre pour le sien.",
+              "Recopier l'article d'un blog reformulé par l'IA, sans citer l'auteur."
+            ]
+          ]
+        },
+        {
+          "type": "definitions",
+          "elements": [
+            {
+              "terme": "Droit à l'image",
+              "definition": "en France, chacun peut s'opposer à ce qu'on diffuse son image sans son accord."
+            },
+            {
+              "terme": "Hypertrucage (en anglais : deepfake)",
+              "definition": "une image, une vidéo ou une voix fabriquée pour faire croire qu'une personne a dit ou fait quelque chose."
+            }
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme une photocopieuse : elle peut copier un billet de banque. Ça ne veut pas dire qu'on a le droit de s'en servir."
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e18",
+          "type": "qcm_unique",
+          "question": "Pour un anniversaire au travail, un collègue veut fabriquer avec une IA une vidéo où la directrice chante, avec sa voix imitée. Elle n'est pas au courant. Qu'en pensez-vous ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "C'est drôle, il n'y a pas de problème."
+            },
+            {
+              "id": "b",
+              "texte": "Ce n'est pas acceptable sans son accord : c'est son image et sa voix."
+            },
+            {
+              "id": "c",
+              "texte": "C'est acceptable si la vidéo est courte."
+            },
+            {
+              "id": "d",
+              "texte": "C'est acceptable si on ne la met pas sur Internet."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Même pour rire, fabriquer la voix ou l'image d'une personne sans son accord porte atteinte à ses droits, et peut la blesser. Avec son accord, c'est une autre histoire.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 20,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        },
+        {
+          "id": "s11-e19",
+          "type": "qcm_unique",
+          "question": "Une petite entreprise demande à une IA d'écrire 20 avis clients enthousiastes pour les publier sur son site. Quel est le problème ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Aucun, si les avis sont bien écrits."
+            },
+            {
+              "id": "b",
+              "texte": "Ce sont de faux avis présentés comme vrais : c'est tromper les clients."
+            },
+            {
+              "id": "c",
+              "texte": "Il faudrait en écrire 50."
+            },
+            {
+              "id": "d",
+              "texte": "Les avis sont trop longs."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Un avis client doit venir d'un vrai client. Des avis inventés trompent les lecteurs : c'est malhonnête, et c'est interdit par les règles de protection des consommateurs.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 20
+        },
+        {
+          "id": "s11-e20",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Vous trouvez un très bon tutoriel sur un blog. Vous voulez vous en servir pour une fiche de votre stage. Comment faire correctement ?",
+          "reponseModele": "Je lis le tutoriel, j'écris ma fiche avec mes mots et mes propres tests, et j'ajoute la source : le nom du blog, le lien et la date.",
+          "explicationCorrection": "On peut s'inspirer d'une source et la résumer avec ses mots, en citant l'auteur ou le lien. On ne fait pas passer le texte d'un autre, même reformulé par une IA, pour le sien.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-7",
+      "titre": "Utiliser l'IA avec mesure",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Chaque demande à une IA fait travailler de gros ordinateurs dans des centres de données. Ils consomment de l'électricité et de l'eau pour se refroidir."
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Ce que l'on sait, et ce que l'on ne sait pas",
+          "elements": [
+            "**Observé** : une demande à une IA générative demande en général beaucoup plus de calcul qu'une recherche classique.",
+            "**Incertain** : les chiffres exacts varient beaucoup selon les études, les modèles et les centres de données. Méfiez-vous d'un chiffre précis sans source.",
+            "**Supposé, à vérifier** : générer une image ou une vidéo demande plus de calcul qu'un texte court."
+          ]
+        },
+        {
+          "type": "paragraphe",
+          "texte": "C'est comme la lumière dans une pièce vide : une fois, ce n'est rien. Toujours, partout, chez tout le monde, ça compte."
+        },
+        {
+          "type": "tableau",
+          "legende": "Le bon outil pour la bonne tâche",
+          "entetes": [
+            "Tâche",
+            "Outil le plus simple"
+          ],
+          "lignes": [
+            [
+              "Calculer 15 % de 80",
+              "La calculatrice."
+            ],
+            [
+              "Trouver les horaires d'une mairie",
+              "Le site de la mairie, ou un moteur de recherche."
+            ],
+            [
+              "Comprendre une notion difficile",
+              "L'IA peut aider, puis une source pour vérifier."
+            ],
+            [
+              "Corriger l'orthographe",
+              "Le correcteur intégré au logiciel, ou l'IA."
+            ]
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e21",
+          "type": "qcm_unique",
+          "question": "Vous voulez connaître la date d'aujourd'hui. Quel outil est le plus raisonnable ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Une IA générative."
+            },
+            {
+              "id": "b",
+              "texte": "L'horloge de l'ordinateur ou du téléphone."
+            },
+            {
+              "id": "c",
+              "texte": "Une IA qui génère une image de calendrier."
+            },
+            {
+              "id": "d",
+              "texte": "Trois IA différentes, pour comparer."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "L'outil le plus simple suffit, et il est juste. Une IA peut même se tromper de date. Utiliser l'IA avec mesure, c'est la garder pour ce qu'elle fait mieux que les autres outils.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 15
+        },
+        {
+          "id": "s11-e22",
+          "type": "qcm_unique",
+          "question": "Un article affirme : « Une question à une IA consomme exactement 37 fois plus d'énergie qu'une recherche. » Aucune source n'est donnée. Comment le recevoir ?",
+          "options": [
+            {
+              "id": "a",
+              "texte": "Je le crois : le chiffre est précis."
+            },
+            {
+              "id": "b",
+              "texte": "Avec prudence : l'idée générale est plausible, mais un chiffre exact sans source ne se vérifie pas."
+            },
+            {
+              "id": "c",
+              "texte": "C'est forcément faux."
+            },
+            {
+              "id": "d",
+              "texte": "Je le partage tout de suite."
+            }
+          ],
+          "reponseCorrecte": "b",
+          "explicationCorrection": "Le chiffre est inventé pour l'exercice. Un chiffre très précis donne l'impression d'être sérieux, mais sans source, on ne peut pas le vérifier (séance 3). L'idée « plus de calcul qu'une recherche » est, elle, largement admise.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 25,
+          "justification": {
+            "libelle": "Pourquoi ? (en une phrase)",
+            "obligatoire": false
+          }
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-8",
+      "titre": "Mes règles d'usage de l'IA, puis à deux",
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Vous avez vu beaucoup de règles dans cet atelier. Maintenant, écrivez **les vôtres** : celles que vous voulez suivre en stage et au travail."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Une bonne règle est courte, concrète, et commence par « Je »."
+        },
+        {
+          "type": "tableau",
+          "legende": "Exemples de règles",
+          "entetes": [
+            "Thème",
+            "Exemple"
+          ],
+          "lignes": [
+            [
+              "Apprendre",
+              "Je fais d'abord seul. J'utilise l'IA pour comprendre, pas pour recopier."
+            ],
+            [
+              "Vérifier",
+              "Je ne lance jamais une commande que je ne comprends pas."
+            ],
+            [
+              "Données",
+              "Je ne colle jamais de nom, de mot de passe ou de donnée de santé."
+            ],
+            [
+              "Honnêteté",
+              "Si on me demande, je dis comment j'ai utilisé l'IA."
+            ]
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "À deux, ensuite",
+          "elements": [
+            "Lisez vos règles à votre voisin ou voisine.",
+            "Chacun choisit la règle de l'autre qu'il trouve la plus utile, et explique pourquoi.",
+            "Gardez vos règles : vous pouvez les recopier sur une feuille ou dans vos notes."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e23",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Écrivez vos 5 règles d'usage de l'IA. Une règle par ligne, qui commence par « Je ».",
+          "reponseModele": "1. Je fais l'exercice seul d'abord, et j'utilise l'IA seulement si je bloque.\n2. Je vérifie à la source tout chiffre, commande ou nom de menu.\n3. Je ne colle jamais de nom, de mot de passe ni de donnée de santé.\n4. En entreprise, je demande d'abord quel outil est autorisé.\n5. Si on me le demande, je dis honnêtement comment j'ai utilisé l'IA.",
+          "explicationCorrection": "Pas de bonne réponse unique. De bonnes règles couvrent plusieurs thèmes : apprendre, vérifier, données, honnêteté, règles de l'entreprise. Elles doivent être les vôtres, pas une copie du tableau.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 60
+        },
+        {
+          "id": "s11-e24",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "À deux : quelle règle de votre voisin ou voisine trouvez-vous la plus utile ? Recopiez-la et expliquez pourquoi en une phrase.",
+          "reponseModele": "« Je dis à mon tuteur quand j'ai utilisé l'IA. » Je la trouve utile parce que je n'y avais pas pensé, et ça évite les malentendus en stage.",
+          "explicationCorrection": "Ce qui compte : avoir écouté l'autre et justifié son choix avec vos mots.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-9",
+      "titre": "Pour aller plus loin (au choix) : 10 minutes sans IA",
+      "auChoix": true,
+      "blocs": [
+        {
+          "type": "paragraphe",
+          "texte": "Cette étape est au choix. Faites-la si vous avez fini les autres."
+        },
+        {
+          "type": "paragraphe",
+          "texte": "Un petit test d'autonomie : écrivez seul, sans IA et sans modèle, un court message professionnel."
+        },
+        {
+          "type": "liste",
+          "elements": [
+            "Prenez 10 minutes.",
+            "Écrivez le message demandé dans l'exercice, seul.",
+            "Si un outil d'IA est disponible, demandez-lui ensuite le même message, et comparez."
+          ],
+          "numerotee": true
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e25",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Sans IA : écrivez à votre tuteur de stage un message pour le prévenir que vous serez en retard demain matin, à cause d'un rendez-vous médical. Ne donnez aucun détail médical.",
+          "reponseModele": "Bonjour Monsieur Martin, je vous préviens que je serai en retard demain matin à cause d'un rendez-vous médical. J'arriverai vers 10 h 30. Je rattraperai le travail prévu. Bonne journée, Sonia.",
+          "explicationCorrection": "Un bon message est poli, court, dit l'heure d'arrivée prévue, et ne donne aucun détail sur la santé : « rendez-vous médical » suffit.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 60
+        },
+        {
+          "id": "s11-e26",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Si vous avez pu comparer avec une IA : qu'est-ce qui est mieux dans votre message, et qu'est-ce qui est mieux dans le sien ? Sinon, relisez votre message : qu'amélioreriez-vous ?",
+          "reponseModele": "Mon message est plus court et plus naturel. Celui de l'IA est plus poli, mais trop long, et il inventait une excuse que je n'avais pas donnée.",
+          "explicationCorrection": "L'important est de savoir juger les deux. Souvent, l'IA est plus longue et plus formelle ; votre message est plus naturel. Garder le meilleur des deux, c'est utiliser l'IA de façon autonome.",
+          "difficulte": "facile",
+          "tempsMinimumSecondes": 40
+        }
+      ]
+    },
+    {
+      "id": "s11-etape-10",
+      "titre": "À garder",
+      "blocs": [
+        {
+          "type": "encadre",
+          "style": "info",
+          "titre": "Utiliser l'IA de façon autonome et responsable",
+          "elements": [
+            "Avant : les 4 questions. Dois-je apprendre ? Saurai-je vérifier ? Des données à protéger ? Ai-je le droit ?",
+            "Pendant : je demande à l'IA de m'aider à apprendre, pas de faire à ma place.",
+            "Après : je vérifie, et je peux tout expliquer à voix haute.",
+            "Toujours : je dis honnêtement comment j'ai utilisé l'IA, et je respecte les règles de l'entreprise et les droits des autres.",
+            "Avec mesure : l'outil le plus simple quand il suffit."
+          ]
+        },
+        {
+          "type": "encadre",
+          "style": "attention",
+          "titre": "Avant de partir",
+          "elements": [
+            "Ouvrez « Plan de la séance ». Vérifiez qu'aucun exercice n'est marqué « (à faire) ».",
+            "Cliquez sur « Enregistrer mon travail dans un fichier ». N'utilisez pas Ctrl + S.",
+            "Donnez le fichier au formateur, comme d'habitude."
+          ]
+        }
+      ],
+      "exercices": [
+        {
+          "id": "s11-e27",
+          "type": "texte_libre",
+          "mode": "modele",
+          "question": "Relisez votre réponse du début de séance (exercice 1). Changeriez-vous quelque chose maintenant ? Expliquez ce qui a changé, ou pourquoi rien n'a changé.",
+          "reponseModele": "Ce matin, je disais que je l'utilisais pour mes mails. Maintenant, j'ajouterais que je lui demande de m'expliquer mes erreurs au lieu de tout corriger, pour progresser en orthographe.",
+          "explicationCorrection": "Ce qui compte, c'est le retour sur sa propre réflexion. Une bonne réponse cite un élément précis de la séance : les 4 questions, l'IA qui aide à apprendre, la transparence, les règles de l'entreprise.",
+          "difficulte": "moyen",
+          "tempsMinimumSecondes": 45
+        }
+      ]
+    }
+  ]
+}

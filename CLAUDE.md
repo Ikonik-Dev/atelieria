@@ -6,7 +6,7 @@
 >
 > Si une demande contredit une règle de ce fichier, **le signaler explicitement avant d'implémenter**. Ne jamais trancher en silence (voir section 5).
 
-**Dernière mise à jour** : 2026-11-24
+**Dernière mise à jour** : 2026-12-01
 
 ---
 
@@ -789,4 +789,24 @@ Une entrée par évolution majeure : règle ajoutée, modifiée ou supprimée, n
   - le bonus de l'étape 8 suppose un outil d'IA dans la salle ; sans lui, l'étape se fait avec la procédure fournie ;
   - l'étape 5 renvoie à l'atelier Culture Web (adresses privées, passerelle), suivi par le même groupe ;
   - questions et corrigés rédigés par une IA, à relire par le formateur ; tests NVDA et zoom 200 % non refaits ; chargement des 33 écrans vérifié en navigateur automatisé à 360 px de large.
+- **Sections du CLAUDE.md impactées** : aucune règle ; contenu
+
+### D-024 — Séance 11 « Utilisation autonome et responsable »
+
+- **Date** : 2026-12-01
+- **Statut** : Acceptée (demandée par le formateur ; contenu à valider par lui, non essayé avec des stagiaires)
+- **Demandée ou validée par** : formateur
+- **Contexte** : atelier « IA – Utilisation autonome et responsable » du mardi 1er décembre 2026, même groupe et même format que les séances 8 à 10 (présentiel l'après-midi, autonomie et entraide). Constat récent du formateur : des réponses copiées d'une IA et des séances bouclées trop vite, sans les gestes demandés.
+- **Décision** :
+  - nouvelle partie `content/seance-11.json`, placée après la séance 10 : 10 étapes, 27 exercices `s11-e01` à `s11-e27`, dont 2 au choix (étape 9) ;
+  - contenu, sans répéter les séances 4 et 9 : les 4 questions avant d'utiliser une IA (apprendre, vérifier, données, droit) avec 6 situations à trier ; apprendre avec l'IA plutôt que la laisser faire (demandes « qui aident à apprendre », test de la voix haute) ; dire qu'on a utilisé une IA ; les règles de l'entreprise (charte informatique, outil autorisé, compte personnel) ; les droits des autres (droit à l'image, hypertrucage, faux avis, plagiat) ; utiliser l'IA avec mesure, avec des affirmations étiquetées Observé, Incertain ou Supposé et un chiffre inventé à juger ; écrire ses 5 règles d'usage puis les comparer à deux ; au choix, 10 minutes sans IA ;
+  - la question d'ouverture est relue en fin de séance ; l'étape 1 rappelle d'importer un ancien fichier **avant** de commencer (cas observé le 30 novembre dans Culture Web : un import tardif remplace le travail du jour) ;
+  - aucun nouveau type, aucun nouveau champ, aucune modification du JavaScript.
+- **Raison** : passer de « savoir vérifier » à « savoir décider », et traiter la copie d'IA par la méthode (demandes qui font apprendre, transparence) plutôt que par l'accusation.
+- **Conséquences et limites acceptées** :
+  - l'exercice `s11-e10` décrit une stagiaire fictive qui copie une IA : rédigé sans nom ni détail reconnaissable ; à retirer si le formateur juge qu'il vise trop un stagiaire du groupe ;
+  - aucune donnée chiffrée sur l'énergie : le seul chiffre (`s11-e22`) est inventé et présenté comme tel dans la correction ;
+  - les règles juridiques (droit à l'image, faux avis) sont simplifiées pour un public FALC ; elles ne remplacent pas un avis juridique ;
+  - l'étape 3 et l'étape 9 tirent profit d'un outil d'IA dans la salle, sans en dépendre ;
+  - tests NVDA et zoom 200 % non refaits ; chargement des 37 écrans vérifié en navigateur automatisé à 360 px de large.
 - **Sections du CLAUDE.md impactées** : aucune règle ; contenu
