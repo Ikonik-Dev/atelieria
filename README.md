@@ -345,6 +345,8 @@ Pour vérifier un fichier, vous pouvez coller son contenu dans un validateur JSO
 | `id` | Oui | Identifiant de la partie, par exemple `"seance-2"`. |
 | `titre` | Oui | Titre, sans le numéro. L'application affiche « Séance 2 : La méthode des 4 questions ». |
 | `objectifs` | Non | Liste de textes affichée sur l'écran de présentation de la partie. |
+| `reponseMinimale` | Non | Longueur minimale des réponses écrites de la partie : `{ "lettres": 30, "mots": 6 }`. S'applique aux exercices `texte_libre` en mode `modele`. Voir plus bas. |
+| `suivantApresValidation` | Non | `true` : sur un exercice obligatoire, le bouton « Suivant » reste inactif tant que l'exercice n'est pas validé. Voir plus bas. |
 | `etapes` | Oui | Liste ordonnée des étapes (au moins une). |
 
 ### Une étape
@@ -400,6 +402,28 @@ Deux règles :
 - **Court.** Le rappel s'affiche sur chaque écran d'exercice de l'étape. Un rappel très long repousse la question vers le bas.
 
 Rappels en place : séance 2 (parcours A, la demande à compléter), séance 3 (comparaison de deux outils ; chasse à l'erreur), séance 6 (parcours A, B et C, la trace de l'agent), séance 7 (banc d'essai, le mode opératoire de la mesure), séance 8 (les 4 cas métier ; les rôles et la grille du travail à deux).
+
+### Réponses écrites minimales et « Suivant » après validation (D-025)
+
+Deux champs de la partie empêchent de répondre par un point et de passer à la suite sans avoir répondu.
+
+**`reponseMinimale`** : `{ "lettres": 30, "mots": 6 }`. Pour chaque exercice `texte_libre` en mode `modele` de la partie, le bouton « Valider ma réponse » reste inactif tant que la réponse :
+
+- compte moins de 30 lettres ou moins de 6 mots (un mot = 2 lettres ou plus) ;
+- répète toujours le même mot (« bla bla bla ») ;
+- ou recopie un morceau de la question.
+
+Un message dit au stagiaire quoi faire (« Votre réponse est trop courte… »). Les textes sont dans `interface.json` (`exercice.messageReponseTropCourte`, `exercice.messageQuestionRecopiee`).
+
+Un exercice peut avoir sa propre règle : `"reponseMinimale": { "lettres": 10, "mots": 2 }`, ou `"reponseMinimale": false` pour n'en avoir aucune (par exemple une réponse qui est un nombre). Un QCM ou un `texte_libre` en mode `comparaison` n'ont une règle que si elle est écrite dans l'exercice lui-même.
+
+**`suivantApresValidation`** : `true`. Sur l'écran d'un exercice obligatoire (pas « au choix ») pas encore validé, « Suivant » devient un bouton inactif avec une phrase d'explication (`navigation.suivantBloque`). Il se débloque dès la validation.
+
+Limites, à connaître :
+
+- c'est un **garde-fou**, pas une note : une phrase de 6 mots hors sujet passe ; une réponse copiée d'une IA aussi ;
+- le menu de gauche et le plan de la partie permettent toujours d'aller ailleurs : c'est voulu, pour ne jamais bloquer sans issue ;
+- en place : séance 11.
 
 Déroulé à l'écran : présentation de la partie → étape 1 (à lire) → exercices de l'étape 1 → étape 2 (à lire) → etc. Chaque exercice a son propre écran. Le repère « Séance 2 › Étape 3 sur 7 › Exercice 4 sur 13 » est toujours visible en haut.
 

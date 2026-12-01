@@ -111,3 +111,35 @@ export function verifierListeDeTextes(objet, champ, erreurs, { obligatoire = tru
 export function estObjet(valeur) {
   return typeof valeur === 'object' && valeur !== null && !Array.isArray(valeur);
 }
+
+/** Met un texte sous une forme simple pour le comparer : minuscules, sans accents, lettres et chiffres seulement. */
+function simplifier(texte) {
+  return String(texte)
+    .normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ')
+    .trim();
+}
+
+/**
+ * Contrôle une réponse écrite avant validation (voir CLAUDE.md, D-025).
+ * regle : { lettres, mots } — nombre minimum de lettres et de mots (un mot = 2 lettres ou plus).
+ * Renvoie null si la réponse suffit, sinon un code :
+ *   - "reponseTropCourte" : trop peu de lettres ou de mots, ou toujours le même mot ;
+ *   - "questionRecopiee"  : la réponse est un morceau recopié de la question.
+ * C'est un garde-fou contre les réponses vides (« . », « ok »), pas une note :
+ * il ne dit rien de la qualité de la réponse.
+ */
+export function controlerReponseEcrite(texte, regle, question = '') {
+  if (typeof texte !== 'string' || !regle) return null;
+  const lettres = (texte.match(/\p{L}/gu) ?? []).length;
+  const mots = (texte.toLowerCase().match(/\p{L}{2,}/gu) ?? []);
+  const differents = new Set(mots).size;
+  const motsMin = regle.mots ?? 0;
+  if (lettres < (regle.lettres ?? 0) || mots.length < motsMin || differents < Math.ceil(motsMin / 2)) {
+    return 'reponseTropCourte';
+  }
+  const reponse = simplifier(texte);
+  if (reponse.length >= 20 && simplifier(question).includes(reponse)) return 'questionRecopiee';
+  return null;
+}

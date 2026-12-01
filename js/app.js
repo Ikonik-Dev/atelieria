@@ -482,8 +482,13 @@ function afficherEcranSeance(main, seance, index) {
         conteneur,
         textes,
         annoncer,
-        auChangement: () => mettreAJourPlan(seance, index),
-        auProblemeSauvegarde: signalerProblemeSauvegarde
+        auChangement: () => {
+          mettreAJourPlan(seance, index);
+          // Bouton « Suivant » débloqué dès que l'exercice est validé (D-025)
+          main.querySelector('.navigation-ecrans')?.replaceWith(construireNavigationEcrans(seance, index));
+        },
+        auProblemeSauvegarde: signalerProblemeSauvegarde,
+        reponseMinimale: regleReponseMinimale(seance, ecran.exercice)
       });
     }
   }
@@ -601,6 +606,31 @@ function mettreAJourPlan(seance, index) {
   plan.querySelector('.plan-liste')?.replaceWith(construirePlan(seance, index));
 }
 
+/**
+ * Règle de longueur minimale d'une réponse écrite (D-025), ou null.
+ * Ordre : champ "reponseMinimale" de l'exercice (false = aucune règle),
+ * sinon champ "reponseMinimale" de la séance, pour les textes libres en mode « modele ».
+ */
+function regleReponseMinimale(seance, exercice) {
+  if (exercice.reponseMinimale === false) return null;
+  if (exercice.reponseMinimale) return exercice.reponseMinimale;
+  const regleSeance = seance.donnees.reponseMinimale;
+  if (!regleSeance || exercice.type !== 'texte_libre' || (exercice.mode ?? 'modele') !== 'modele') return null;
+  return regleSeance;
+}
+
+/**
+ * Vrai si « Suivant » doit rester bloqué sur cet écran (D-025) : séance avec
+ * "suivantApresValidation", exercice obligatoire, ouvert et pas encore validé.
+ */
+function suivantBloque(seance, ecran) {
+  return seance.donnees.suivantApresValidation === true
+    && ecran.genre === 'exercice'
+    && ecran.etape.auChoix !== true
+    && exercicesManquants(ecran.etape).length === 0
+    && !lireExercice(ecran.id)?.valide;
+}
+
 function construireNavigationEcrans(seance, index) {
   const nav = textes.navigation;
   const zone = creer('nav', { classe: 'navigation-ecrans', 'aria-label': nav.navigationEcrans });
@@ -610,7 +640,19 @@ function construireNavigationEcrans(seance, index) {
   if (precedent) {
     zone.append(lienBouton(`#/${seance.routeId}/${precedent.id}`, nav.precedent, '', 'bouton bouton-secondaire'));
   }
-  if (suivant) {
+  if (suivant && suivantBloque(seance, seance.ecrans[index])) {
+    // Bouton inactif mais atteignable au clavier : il dit pourquoi on ne peut pas encore passer.
+    const raison = creer('p', { classe: 'message-etat', id: `raison-suivant-${index}`, texte: nav.suivantBloque });
+    const bouton = creer('button', {
+      type: 'button',
+      classe: 'bouton bouton-principal',
+      texte: nav.suivant,
+      'aria-disabled': 'true',
+      'aria-describedby': raison.id
+    });
+    bouton.addEventListener('click', () => annoncer(nav.suivantBloque));
+    zone.append(bouton, raison);
+  } else if (suivant) {
     zone.append(lienBouton(`#/${seance.routeId}/${suivant.id}`, nav.suivant));
   } else {
     // Partie suivante : dans l'ordre de la liste "seances" de interface.json

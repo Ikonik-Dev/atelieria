@@ -804,9 +804,30 @@ Une entrée par évolution majeure : règle ajoutée, modifiée ou supprimée, n
   - aucun nouveau type, aucun nouveau champ, aucune modification du JavaScript.
 - **Raison** : passer de « savoir vérifier » à « savoir décider », et traiter la copie d'IA par la méthode (demandes qui font apprendre, transparence) plutôt que par l'accusation.
 - **Conséquences et limites acceptées** :
-  - l'exercice `s11-e10` décrit une stagiaire fictive qui copie une IA : rédigé sans nom ni détail reconnaissable ; à retirer si le formateur juge qu'il vise trop un stagiaire du groupe ;
+  - l'exercice `s11-e10` décrit un stagiaire fictif qui fait faire ses exercices par une IA ; réécrit le 2026-12-01 à la demande du formateur : au masculin, neutre, centré sur la compétence en stage, sans allusion aux réponses copiées observées dans le groupe (l'option « une réponse qui a l'air d'un stagiaire » de `s11-e08` est retirée pour la même raison) ;
   - aucune donnée chiffrée sur l'énergie : le seul chiffre (`s11-e22`) est inventé et présenté comme tel dans la correction ;
   - les règles juridiques (droit à l'image, faux avis) sont simplifiées pour un public FALC ; elles ne remplacent pas un avis juridique ;
   - l'étape 3 et l'étape 9 tirent profit d'un outil d'IA dans la salle, sans en dépendre ;
   - tests NVDA et zoom 200 % non refaits ; chargement des 37 écrans vérifié en navigateur automatisé à 360 px de large.
 - **Sections du CLAUDE.md impactées** : aucune règle ; contenu
+
+### D-025 — Réponses écrites minimales et « Suivant » bloqué avant validation
+
+- **Date** : 2026-12-01
+- **Statut** : Acceptée (demandée par le formateur, en place pour la séance 11 ; tests NVDA et clavier à refaire)
+- **Demandée ou validée par** : formateur
+- **Contexte** : plusieurs fichiers d'export montrent des réponses écrites réduites à « . » ou recopiées (la question, un tableau de la séance), et des séances finies en moins de 2 heures. Le formateur demande que ce soit **bloquant** : impossible de valider une réponse vide ou trop courte, et impossible de passer à l'exercice suivant sans avoir répondu.
+- **Décision** :
+  - **signalé au formateur, règle 2.3** : modification du JavaScript (`outils.js`, `moteur-exercices.js`, `app.js`, `chargeur-contenu.js`) pour deux **champs de format**, comme `rappel` (D-018). Tout le réglage reste dans les JSON ; aucun nouveau type d'exercice ;
+  - champ de partie `reponseMinimale` (`{ "lettres", "mots" }`) pour les `texte_libre` en mode `modele`, avec surcharge par exercice (objet ou `false`) : le moteur garde « Valider ma réponse » inactif (`aria-disabled`, règle 2.2) si la réponse a trop peu de lettres ou de mots, répète le même mot, ou recopie un morceau de la question ; un message visible dit quoi faire ;
+  - champ de partie `suivantApresValidation` : sur un exercice obligatoire non validé, « Suivant » devient un bouton inactif, atteignable au clavier, avec une phrase d'explication ; il se débloque à la validation ;
+  - textes dans `interface.json` (`exercice.messageReponseTropCourte`, `exercice.messageQuestionRecopiee`, `navigation.suivantBloque`, code d'erreur `regleReponseMinimale`) ;
+  - activé pour la séance 11 : 30 lettres et 6 mots minimum ; l'étape 1 prévient les stagiaires.
+- **Raison** : le délai minimum (2.2) freine, mais n'empêchait pas de valider « . ». Un contrôle de longueur est simple, compréhensible par le stagiaire, et réglable par le formateur sans développeur.
+- **Conséquences et limites acceptées** :
+  - **garde-fou, pas une évaluation** : une phrase hors sujet ou copiée d'une IA passe le contrôle. Seule la lecture du formateur juge le fond ;
+  - **pas de blocage total, volontairement** : le menu et le plan de la partie permettent toujours d'aller à un autre écran (règle 1.4 : aucune situation de blocage sans issue). Un stagiaire qui contourne ainsi laisse des exercices « (à faire) » visibles dans le plan et dans son fichier ;
+  - un stagiaire réellement bloqué ne peut pas avancer par « Suivant » : la consigne lui dit de demander à son voisin puis au formateur ;
+  - opt-in par partie : les séances 1 à 10 ne changent pas (certains textes libres y attendent une réponse courte, par exemple un temps mesuré en séance 7) ;
+  - tests faits en navigateur automatisé (réponse « . », question recopiée, bonne réponse, déblocage de « Suivant », étapes au choix et séance 10 inchangées) ; tests NVDA et clavier à refaire.
+- **Sections du CLAUDE.md impactées** : 2.2 et 2.3 (appliquées ; champs de format ajoutés), 4.1

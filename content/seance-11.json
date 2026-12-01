@@ -9,6 +9,11 @@
     "respecter les règles d'une entreprise et les droits des autres ;",
     "écrire ses propres règles d'usage de l'IA."
   ],
+  "reponseMinimale": {
+    "lettres": 30,
+    "mots": 6
+  },
+  "suivantApresValidation": true,
   "etapes": [
     {
       "id": "s11-etape-1",
@@ -32,7 +37,9 @@
           "titre": "Écrivez de vraies réponses",
           "elements": [
             "Dans les questions où l'on écrit, un point ou un mot seul ne suffit pas.",
-            "Écrivez au moins une phrase, avec vos mots. Aujourd'hui plus que jamais : c'est le sujet de la séance."
+            "Écrivez au moins une phrase, avec vos mots. Aujourd'hui plus que jamais : c'est le sujet de la séance.",
+            "Une réponse trop courte, ou qui recopie la question, ne peut pas être validée.",
+            "Pour passer à l'exercice suivant, il faut d'abord valider celui-ci. Prenez votre temps."
           ]
         },
         {
@@ -378,7 +385,7 @@
             },
             {
               "id": "b",
-              "texte": "« Écris-moi une réponse qui a l'air d'avoir été écrite par un stagiaire. »"
+              "texte": "« Écris un long texte sur le sujet, je recopierai le passage qui convient. »"
             },
             {
               "id": "c",
@@ -390,7 +397,7 @@
             }
           ],
           "reponseCorrecte": "c",
-          "explicationCorrection": "On garde l'effort de trouver, et l'IA explique ce qui manque. Demander une réponse « qui a l'air d'un stagiaire », c'est vouloir cacher l'usage de l'IA : c'est exactement ce qu'il ne faut pas faire.",
+          "explicationCorrection": "On garde l'effort de trouver, et l'IA explique ce qui manque. Les autres demandes font faire le travail par l'IA : on obtient une réponse, mais on n'apprend rien.",
           "difficulte": "facile",
           "tempsMinimumSecondes": 20
         },
@@ -407,19 +414,19 @@
         {
           "id": "s11-e10",
           "type": "qcm_unique",
-          "question": "Une stagiaire répond aux exercices de la formation en copiant les réponses d'une IA. Elle finit vite, avec de bonnes notes. Qu'est-ce qu'elle risque le plus ?",
+          "question": "Un stagiaire en formation de technicien fait faire tous ses exercices de réseau par une IA. Six mois plus tard, en stage, son tuteur lui demande de trouver pourquoi un poste n'a plus Internet. Qu'est-ce qu'il risque le plus ?",
           "options": [
             {
               "id": "a",
-              "texte": "Rien : le travail est fait."
+              "texte": "Rien : il demandera à l'IA."
             },
             {
               "id": "b",
-              "texte": "De ne pas savoir faire seule, en stage ou en entretien, ce que la formation devait lui apprendre."
+              "texte": "De ne pas savoir s'y prendre seul, parce qu'il n'a jamais fait les étapes lui-même."
             },
             {
               "id": "c",
-              "texte": "Que l'IA lui fasse payer les réponses."
+              "texte": "Que l'IA refuse de répondre."
             },
             {
               "id": "d",
@@ -427,7 +434,7 @@
             }
           ],
           "reponseCorrecte": "b",
-          "explicationCorrection": "La note n'est pas le but : le but, c'est la compétence. En entretien ou en stage, il n'y a pas de bouton « copier ». Et le formateur ne peut plus l'aider, car il ne voit pas ce qu'elle ne sait pas faire.",
+          "explicationCorrection": "Un exercice sert à s'entraîner, comme un sportif à l'entraînement. L'IA peut aider à comprendre, mais c'est en faisant soi-même qu'on apprend. Et en stage, l'IA n'est pas toujours autorisée ni disponible (étape 5).",
           "difficulte": "facile",
           "tempsMinimumSecondes": 20,
           "justification": {

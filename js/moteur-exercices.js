@@ -21,7 +21,7 @@
  * un lecteur d'écran ne peut donc pas les lire avant.
  */
 
-import { creer, ajouterTexteRiche } from './outils.js';
+import { creer, ajouterTexteRiche, formater, controlerReponseEcrite } from './outils.js';
 import { obtenirType } from './types/registre.js';
 import { lireExercice, enregistrerExercice } from './progression.js';
 
@@ -34,9 +34,10 @@ import { lireExercice, enregistrerExercice } from './progression.js';
  *   annoncer    : fonction qui fait lire un message par les lecteurs d'écran
  *   auChangement: fonction appelée quand l'état de l'exercice change (pour mettre à jour le plan)
  *   auProblemeSauvegarde : fonction appelée si la réponse n'a pas pu être écrite sur l'ordinateur
+ *   reponseMinimale : { lettres, mots } ou null — longueur minimale d'une réponse écrite (D-025)
  * Renvoie { arreter } : à appeler quand on quitte l'écran (arrête le minuteur).
  */
-export function afficherExercice({ exercice, conteneur, textes, annoncer, auChangement = () => {}, auProblemeSauvegarde = () => {} }) {
+export function afficherExercice({ exercice, conteneur, textes, annoncer, auChangement = () => {}, auProblemeSauvegarde = () => {}, reponseMinimale = null }) {
   const type = obtenirType(exercice.type);
   const textesType = textes.types[exercice.type] ?? {};
   const t = textes.exercice;
@@ -81,12 +82,25 @@ export function afficherExercice({ exercice, conteneur, textes, annoncer, auChan
   }
 
   /** Met à jour le bouton « Valider » et le message d'aide selon la situation. */
+  /**
+   * Réponse écrite trop courte ou recopiée de la question (D-025) : renvoie le message à afficher,
+   * ou null si la réponse suffit. Seulement si une règle est donnée pour cet exercice.
+   */
+  function messageReponseInsuffisante(reponse) {
+    const code = controlerReponseEcrite(reponse, reponseMinimale, exercice.question);
+    if (code === 'reponseTropCourte') return formater(t.messageReponseTropCourte, { mots: reponseMinimale.mots ?? 0 });
+    if (code === 'questionRecopiee') return t.messageQuestionRecopiee;
+    return null;
+  }
+
   function mettreAJourAvantValidation() {
     const reponse = type.lireReponse(zoneQuestion);
-    const pret = delaiEcoule && reponse !== null;
+    const insuffisante = reponse === null ? null : messageReponseInsuffisante(reponse);
+    const pret = delaiEcoule && reponse !== null && insuffisante === null;
     rendreActif(boutonValider, pret);
     if (!delaiEcoule) message.textContent = t.messageDelai;
     else if (reponse === null) message.textContent = t.messageRepondre;
+    else if (insuffisante) message.textContent = insuffisante;
     else message.textContent = t.messagePret;
   }
 
@@ -155,7 +169,7 @@ export function afficherExercice({ exercice, conteneur, textes, annoncer, auChan
       return;
     }
     const reponse = type.lireReponse(zoneQuestion);
-    if (reponse === null) return;
+    if (reponse === null || messageReponseInsuffisante(reponse) !== null) return;
 
     const note = type.estCorrecte(exercice, reponse);
     const resultat = note === null ? 'non_note' : (note ? 'juste' : 'faux');

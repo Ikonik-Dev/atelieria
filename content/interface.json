@@ -6,13 +6,22 @@
     "langueDates": "fr-FR"
   },
   "seances": [
-    { "fichier": "avant-de-commencer.json", "etiquette": "Avant de commencer" },
+    {
+      "fichier": "avant-de-commencer.json",
+      "etiquette": "Avant de commencer"
+    },
     "seance-1.json",
     "seance-2.json",
     "seance-3.json",
     "seance-4.json",
-    { "fichier": "mes-besoins.json", "etiquette": "Mes besoins" },
-    { "fichier": "bilan.json", "etiquette": "Bilan" },
+    {
+      "fichier": "mes-besoins.json",
+      "etiquette": "Mes besoins"
+    },
+    {
+      "fichier": "bilan.json",
+      "etiquette": "Bilan"
+    },
     "seance-5.json",
     "seance-6.json",
     "seance-7.json",
@@ -34,7 +43,8 @@
     "info": "ℹ",
     "attention": "⚠",
     "astuce": "★",
-    "verrou": "🔒", "telechargement": "⬇"
+    "verrou": "🔒",
+    "telechargement": "⬇"
   },
   "navigation": {
     "lienEvitement": "Aller au contenu",
@@ -46,6 +56,7 @@
     "navigationEcrans": "Passer à l'écran précédent ou suivant",
     "precedent": "← Précédent",
     "suivant": "Suivant →",
+    "suivantBloque": "Pour passer à la suite, répondez à cet exercice puis cliquez sur « Valider ma réponse ». Si vous bloquez, demandez à votre voisin, puis au formateur.",
     "seanceSuivante": "Aller à la partie suivante →",
     "retourAccueil": "Revenir à l'accueil",
     "commencerSeance": "Commencer",
@@ -104,6 +115,8 @@
     "messageDelai": "Prenez le temps de bien lire. Le bouton « Valider ma réponse » sera bientôt disponible.",
     "annonceDelaiTermine": "Vous pouvez maintenant valider votre réponse.",
     "messagePret": "Quand vous êtes prêt, cliquez sur « Valider ma réponse ».",
+    "messageReponseTropCourte": "Votre réponse est trop courte. Écrivez au moins une vraie phrase, avec vos mots (environ {mots} mots). Ensuite, vous pourrez valider.",
+    "messageQuestionRecopiee": "Votre réponse recopie la question. Écrivez votre propre réponse, avec vos mots. Ensuite, vous pourrez valider.",
     "avertissementDefinitif": "Attention : après la validation, vous ne pourrez plus changer votre réponse.",
     "messageReponseEnregistree": "Votre réponse est enregistrée. Vous pouvez maintenant voir la correction.",
     "messageReponseNonSauvegardee": "Votre réponse est gardée sur cette page. Mais elle n'est pas enregistrée sur l'ordinateur. Pensez à enregistrer votre travail dans un fichier.",
@@ -196,7 +209,8 @@
       "reponsesAccepteesManquantes": "En mode « comparaison », il faut une liste « reponsesAcceptees » avec au moins une réponse.",
       "modeleOuExplication": "En mode « modele », il faut au moins un des deux champs : « reponseModele » ou « explicationCorrection ».",
       "idExerciceInconnu": "L'exercice « {valeur} » n'existe dans aucune partie du livret.",
-      "cheminRelatif": "Le chemin « {valeur} » doit être relatif, en minuscules, sans espace ni accent. Exemple : assets/documents/mon-fichier.pdf."
+      "cheminRelatif": "Le chemin « {valeur} » doit être relatif, en minuscules, sans espace ni accent. Exemple : assets/documents/mon-fichier.pdf.",
+      "regleReponseMinimale": "Ce champ doit être un objet comme { \"lettres\": 30, \"mots\": 6 }, avec des nombres entiers sans guillemets. Pour un exercice, false est aussi possible."
     },
     "titreSeanceIndisponible": "Cette partie n'est pas disponible",
     "texteSeanceIndisponible": "Le fichier de cette partie a un problème.",
